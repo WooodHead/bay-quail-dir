@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "bay-quail-dir";
+export const BRAND_NAME = "BayQuail";
+export const BRAND_MONOGRAM = "BQ";
+export const PROD_HOST = "bayquail.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_BAYS = 6;
+export const DEFAULT_LOCATIONS = 1;

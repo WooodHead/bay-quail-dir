@@ -1,0 +1,403 @@
+{
+  "slug": "dvi-estimating-and-detailing-software-fees-2026",
+  "title": "DVI, Parts Inventory, Detailing & Auto Glass Fees (2026)",
+  "subtitle": "Compare Urable, Mobile Tech RX, Omega EDI, Fulcrum, GoAudits, Sortly, and Zoho Inventory across flat-shop, admin-plus-seat, per-user, SKU-cap, and usage-based EDI/VIN/SMS pricing.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT mechanical safety certification, brake or torque repair advice, vehicle inspection sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice. Always verify current transaction rates, minimums, SKU limits, and contract terms directly with each vendor before subscribing.",
+  "sections": [
+    {
+      "heading": "Why Specialty Shop Add-Ons Break Flat Software Budgets",
+      "paragraphs": [
+        "General shop management suites cover repair orders and invoicing well, yet specialized automotive businesses—detailing and paint-protection film (PPF) studios, mobile dent and recon crews, auto glass installers, fleet inspection teams, and parts counters—often rely on focused tools with very different billing mechanics.",
+        "Four distinct pricing structures appear inside the BayQuail 2026 verified directory (159 total verified platforms as of 2026-12-25, including 26 tire-collision tools and 40 dvi-estimating platforms). First is flat-shop or flat-org pricing, where headcount or job count sits inside a predictable band. Second is admin-base plus extra-user pricing, which charges one price for the office lead and a smaller rate for each field technician. Third is pure per-user licensing, where every login increases the bill linearly. Fourth—and easiest to underestimate—is usage-based transaction pricing for VIN lookups, SMS alerts, and EDI insurance submissions.",
+        "As documented across BayQuail's 2026 catalog methodology, six mainstream vendors (Jobber, Shop-Ware, Shop Boss, ALLDATA, Protractor, and Mitchell 1) are excluded from the 159 verified cards solely due to blocked preview capture or 404/logo-only pricing pages, so this guide compares only the seven specialty platforms with verified 2026 USD rate cards in our catalog."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Rate Card Matrix (7 Specialty Platforms)",
+      "paragraphs": [
+        "Start by matching each vendor's category, billing style, published minimums, and caps. Pay special attention to Sortly's item cap (100 unique items on Free), Omega EDI's 10-user floor on High-volume, Zoho Inventory's 500-order cap on Standard, and the separate add-on fees attached to Urable and Omega EDI."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Category)",
+          "Pricing Model",
+          "Published Tiers (USD)",
+          "Caps & Minimums",
+          "Extra User / Usage Fees"
+        ],
+        "rows": [
+          [
+            "Urable (tire-collision)",
+            "Per location (commercial)",
+            "Express $70/mo ($840/yr); Pro $110/mo ($1,320/yr); Enterprise $183/mo ($2,200/yr)",
+            "Detailing & PPF shop tiers",
+            "SMS/voice add-on +$35/mo (+$420/yr)"
+          ],
+          [
+            "Mobile Tech RX (tire-collision)",
+            "Admin base + extra user (commercial)",
+            "Starter $39/admin/mo ($429/yr); Standard $99/admin/mo ($1,089/yr); Pro $199/admin/mo ($2,189/yr)",
+            "Annual admin rate equals 11 months",
+            "+$15/user/mo (Starter); +$29/user/mo (Standard & Pro)"
+          ],
+          [
+            "Omega EDI (tire-collision)",
+            "Per user + usage (commercial)",
+            "Chip & Crack $9.95/user/mo; Replacement $29.95/user/mo; High-volume $39.95/user/mo",
+            "High-volume has a 10-user minimum ($399.50/mo floor)",
+            "VIN lookup $1; SMS $0.05; EDI $1–$2 per transaction"
+          ],
+          [
+            "Fulcrum (dvi-estimating)",
+            "Per user (commercial)",
+            "Standard $43/user/mo; Integration tier $55/user/mo",
+            "Inspection & field data capture",
+            "Scales linearly per user seat"
+          ],
+          [
+            "GoAudits (dvi-estimating)",
+            "Per user (commercial)",
+            "Starter $10/user/mo ann ($12 mo); Enterprise $30/user/mo ann ($35 mo)",
+            "Audit & vehicle checklist app",
+            "Scales linearly per user seat"
+          ],
+          [
+            "Sortly (dvi-estimating)",
+            "Flat tier (freemium)",
+            "Free $0; Advanced $24/mo ann ($288/yr) or $49/mo; Ultra $74/mo ann ($888/yr) or $149/mo",
+            "Free capped at 100 unique items",
+            "Monthly billing is roughly 2× annual cost"
+          ],
+          [
+            "Zoho Inventory (dvi-estimating)",
+            "Flat org + seats (commercial)",
+            "Standard $29/mo; Premium $79/mo; Plus $129/mo; Enterprise $249/mo (annual)",
+            "Standard: 500 orders, 3 users, 2 locations",
+            "Extra user $7.50/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Team-Size Cost Curves: 1, 4, and 10 Users (Base Subscriptions Only)",
+      "paragraphs": [
+        "Comparing a detailing shop with two bays against a ten-van auto glass fleet makes the difference between flat-shop, admin-plus-seat, and per-user licensing unmistakable. The table below calculates base monthly subscription bills for 1, 4, and 10 total users (treating 1 of those users as the admin on Mobile Tech RX and using annual billing wherever a vendor publishes a separate annual rate).",
+        "Notice how flat-shop pricing (Urable) stays flat from 1 to 10 users, admin-plus-seat pricing (Mobile Tech RX) scales moderately, pure per-user tools (Fulcrum, GoAudits, Omega EDI Replacement) rise in direct proportion to headcount, and Omega EDI High-volume enforces a $399.50/mo floor even if only one person logs in.",
+        "On Urable, note that the vendor's published Enterprise annual rate is $2,200/yr while its rounded monthly rate is $183/mo (12 × $183 = $2,196); we display the exact verified published figures so budgets stay accurate."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "1 User / Mo",
+          "4 Users / Mo",
+          "10 Users / Mo",
+          "10 Users Annualized (No Usage)"
+        ],
+        "rows": [
+          [
+            "Urable Express (flat shop)",
+            "$70.00",
+            "$70.00",
+            "$70.00",
+            "$840.00"
+          ],
+          [
+            "Urable Pro (flat shop)",
+            "$110.00",
+            "$110.00",
+            "$110.00",
+            "$1,320.00"
+          ],
+          [
+            "Urable Enterprise (flat shop)",
+            "$183.00",
+            "$183.00",
+            "$183.00",
+            "$2,200.00 (published yr)"
+          ],
+          [
+            "Mobile Tech RX Starter (1 admin + extra)",
+            "$39.00",
+            "$84.00",
+            "$174.00",
+            "$2,049.00 (admin $429 + 9×$15×12)"
+          ],
+          [
+            "Mobile Tech RX Standard (1 admin + extra)",
+            "$99.00",
+            "$186.00",
+            "$360.00",
+            "$4,221.00 (admin $1,089 + 9×$29×12)"
+          ],
+          [
+            "Mobile Tech RX Pro (1 admin + extra)",
+            "$199.00",
+            "$286.00",
+            "$460.00",
+            "$5,321.00 (admin $2,189 + 9×$29×12)"
+          ],
+          [
+            "Omega EDI Chip & Crack (base only)",
+            "$9.95",
+            "$39.80",
+            "$99.50",
+            "$1,194.00"
+          ],
+          [
+            "Omega EDI Replacement (base only)",
+            "$29.95",
+            "$119.80",
+            "$299.50",
+            "$3,594.00"
+          ],
+          [
+            "Omega EDI High-volume (10-user min)",
+            "$399.50",
+            "$399.50",
+            "$399.50",
+            "$4,794.00"
+          ],
+          [
+            "Fulcrum Standard ($43/user)",
+            "$43.00",
+            "$172.00",
+            "$430.00",
+            "$5,160.00"
+          ],
+          [
+            "Fulcrum Integration ($55/user)",
+            "$55.00",
+            "$220.00",
+            "$550.00",
+            "$6,600.00"
+          ],
+          [
+            "GoAudits Starter (annual $10/user)",
+            "$10.00",
+            "$40.00",
+            "$100.00",
+            "$1,200.00"
+          ],
+          [
+            "GoAudits Enterprise (annual $30/user)",
+            "$30.00",
+            "$120.00",
+            "$300.00",
+            "$3,600.00"
+          ],
+          [
+            "Zoho Inventory Standard (3 incl., +$7.50)",
+            "$29.00",
+            "$36.50",
+            "$81.50",
+            "$978.00 (if ≤500 orders, ≤2 locs)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Mobile Tech RX annualized column combines the discounted annual admin prepayment ($429 / $1,089 / $2,189, equal to 11 months of the monthly admin rate) plus 12 months of the published monthly extra-user fee ($15 or $29 per additional user). Verify directly with Mobile Tech RX whether extra-user seats receive an annual discount.",
+        "Zoho Inventory Standard's 10-user example assumes your business stays within its published cap of 500 orders and 2 locations; exceeding those caps triggers a tier upgrade to Premium ($79/mo), Plus ($129/mo), or Enterprise ($249/mo)."
+      ]
+    },
+    {
+      "heading": "Usage-Based Fees in Auto Glass: Why EDI, VIN, and SMS Beat Seat Price",
+      "paragraphs": [
+        "For auto glass shops comparing Omega EDI against fixed-price software, base user fees tell less than half the story. Every completed windshield replacement typically pulls a VIN lookup ($1 per lookup), exchanges customer scheduling texts ($0.05 per SMS), and—when billed through insurance networks—submits an EDI transaction ($1 to $2 per submission).",
+        "The scenario table below shows pure transaction-fee totals across three realistic monthly job volumes using Omega EDI's exact verified unit prices, then adds the base 10-user High-volume subscription ($399.50/mo) so you can see the full bill.",
+        "At 1,000 jobs per month with 1,000 VIN lookups, 2,500 outbound SMS messages, and 750 insurance EDI submissions, usage fees reach $1,875 to $2,625 per month—nearly 5× to 6.6× higher than the software seat subscription itself."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Scenario (Illustrative Volume)",
+          "VIN Lookups ($1 ea)",
+          "SMS ($0.05 ea)",
+          "EDI ($1–$2 ea)",
+          "Total Usage Fees / Mo",
+          "With 10-User High-Vol Base ($399.50)"
+        ],
+        "rows": [
+          [
+            "Low: 100 VIN, 200 SMS, 50 EDI",
+            "$100.00",
+            "$10.00",
+            "$50–$100",
+            "$160–$210",
+            "$559.50–$609.50 / mo"
+          ],
+          [
+            "Medium: 300 VIN, 600 SMS, 200 EDI",
+            "$300.00",
+            "$30.00",
+            "$200–$400",
+            "$530–$730",
+            "$929.50–$1,129.50 / mo"
+          ],
+          [
+            "High: 1,000 VIN, 2,500 SMS, 750 EDI",
+            "$1,000.00",
+            "$125.00",
+            "$750–$1,500",
+            "$1,875–$2,625",
+            "$2,274.50–$3,024.50 / mo"
+          ]
+        ]
+      },
+      "bullets": [
+        "Even before hitting 1,000 jobs, cash-only chip-and-crack shops keep costs dramatically lower by skipping EDI claims and limiting unnecessary VIN decodes.",
+        "Urable takes the opposite packaging approach for detailing and PPF shops: instead of metering every text individually, it offers a flat SMS/voice add-on at +$35/mo (+$420/yr per shop). Adding SMS/voice turns Urable Express into $105/mo ($1,260/yr), Pro into $145/mo ($1,740/yr), and Enterprise into $2,620/yr ($2,200 base + $420 add-on)."
+      ]
+    },
+    {
+      "heading": "Parts Inventory Caps & Annual-vs-Monthly Traps: Sortly vs. Zoho Inventory",
+      "paragraphs": [
+        "Independent parts rooms and multi-bay shops tracking filters, brake pads, fasteners, and shop consumables often choose between visual barcode apps like Sortly and order-focused inventory systems like Zoho Inventory. Their pricing traps sit in completely different spots.",
+        "Sortly's Free plan ($0) caps your catalog at 100 unique items—fine for detailing towels, coatings, or specialty diagnostic adapters, yet far too small for a general repair parts shelf holding hundreds of oil filters and sensors. Moving up to Sortly Advanced or Ultra creates one of the steepest monthly penalties in software: paying monthly costs roughly double the annual price ($49/mo vs. $24/mo on Advanced; $149/mo vs. $74/mo on Ultra).",
+        "Zoho Inventory publishes annual per-organization tiers ($29 to $249/mo) with clear expansion steps. On Standard ($29/mo annual, $348/yr), you get 500 orders, 3 users, and 2 locations, and extra users cost $7.50/mo ($90/user/yr). Notice that paying for 10 users on Standard ($81.50/mo, $978/yr) stays cheaper than jumping straight to Plus ($129/mo) as long as your order count stays under 500 and you stay within 2 locations."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Inventory Tool)",
+          "Monthly Billing (Mo / Yr)",
+          "Annual Billing (Mo / Yr)",
+          "Key Cap / Limit",
+          "Annual Savings vs. Monthly"
+        ],
+        "rows": [
+          [
+            "Sortly Free",
+            "$0 / $0",
+            "$0 / $0",
+            "100 unique items max",
+            "N/A"
+          ],
+          [
+            "Sortly Advanced",
+            "$49 / $588",
+            "$24 / $288",
+            "Upgraded SKU tracking above Free",
+            "$300/yr (51.0%)"
+          ],
+          [
+            "Sortly Ultra",
+            "$149 / $1,788",
+            "$74 / $888",
+            "Higher tier capacity & team workflows",
+            "$900/yr (50.3%)"
+          ],
+          [
+            "Zoho Inventory Standard",
+            "Annual org rate listed",
+            "$29 / $348",
+            "500 orders, 3 users, 2 locations; +$7.50/extra user",
+            "Verify monthly quote directly"
+          ],
+          [
+            "Zoho Inventory Premium",
+            "Annual org rate listed",
+            "$79 / $948",
+            "Higher org tier above Standard",
+            "Verify monthly quote directly"
+          ],
+          [
+            "Zoho Inventory Plus",
+            "Annual org rate listed",
+            "$129 / $1,548",
+            "Expanded multi-tier org plan",
+            "Verify monthly quote directly"
+          ],
+          [
+            "Zoho Inventory Enterprise",
+            "Annual org rate listed",
+            "$249 / $2,988",
+            "Highest listed annual org tier",
+            "Verify monthly quote directly"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Inspection Tool Trade-Offs: Fulcrum vs. GoAudits",
+      "paragraphs": [
+        "When a shop only needs structured digital vehicle checklists, photo documentation, or recurring safety/lot walk-throughs without paying for a full repair-order suite, dedicated inspection apps compete directly on seat price.",
+        "GoAudits lists Starter at $10/user/mo annual ($12/mo monthly) and Enterprise at $30/user/mo annual ($35/mo monthly). Annual billing saves $2/user/mo (16.7%) on Starter and $5/user/mo (14.3%) on Enterprise. For a ten-person team on Starter, total cost is $100/mo ($1,200/yr).",
+        "Fulcrum focuses on broader field data capture and custom inspection workflows at $43/user/mo, stepping up to $55/user/mo on its higher integration tier. At ten users, Fulcrum runs $430/mo ($5,160/yr) or $550/mo ($6,600/yr)—more than four times GoAudits Starter, and roughly equal to running a full-featured single-rooftop shop suite if you forget to check whether your existing management app already includes digital vehicle inspections."
+      ]
+    },
+    {
+      "heading": "Shop Selection Checklist Before Signing Any Specialty Contract",
+      "paragraphs": [
+        "Walk through these seven concrete checks before combining a specialty app with your main shop software:"
+      ],
+      "bullets": [
+        "Count real active logins, not just owners: include lot porters, detailers, glass techs, estimators, and office billing clerks before picking per-user tools like Fulcrum, GoAudits, or Omega EDI.",
+        "Model 90 days of real transaction volume: count monthly VIN lookups, outbound SMS messages, and insurance EDI claims before signing with usage-based software such as Omega EDI.",
+        "Check SMS packaging: decide whether a flat add-on (such as Urable's +$35/mo SMS/voice bundle) beats metered $0.05/text pricing (as in Omega EDI or Fullbay) at your messaging volume.",
+        "Verify minimums and floors: avoid paying a 10-user floor on Omega EDI High-volume ($399.50/mo) until your team and volume justify stepping up from Replacement ($29.95/user/mo).",
+        "Audit unique SKU counts before choosing inventory software: do not start a general repair parts room on Sortly Free (100 unique items), and avoid paying Sortly's ~2× monthly rate once you pass the pilot stage.",
+        "Check order and location ceilings: confirm your monthly order count stays under Zoho Inventory Standard's 500-order and 2-location caps before counting on its $29/mo annual budget.",
+        "Keep compliance disclaimers straight: digital checklists and inspection apps organize photos and notes only; they never constitute mechanical safety certification, brake or torque sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which specialty software is cheapest for a 10-person inspection or checklist team?",
+      "a": "Among the verified platforms in this guide, GoAudits Starter is the lowest at $10/user/mo annual ($100/mo or $1,200/yr for 10 users). GoAudits Enterprise is $30/user/mo annual ($300/mo). Fulcrum costs $43/user/mo ($430/mo for 10 users) or $55/user/mo ($550/mo) on its integration tier."
+    },
+    {
+      "q": "How much does Mobile Tech RX cost for a 1-admin, 3-tech crew?",
+      "a": "A 4-person crew (1 admin plus 3 additional users) runs $84/mo on Starter ($39 admin + 3×$15), $186/mo on Standard ($99 admin + 3×$29), or $286/mo on Pro ($199 admin + 3×$29). Prepaying the admin base annually ($429 / $1,089 / $2,189) saves one full month on the admin license."
+    },
+    {
+      "q": "Why can Omega EDI's monthly invoice be several times higher than its per-user fee?",
+      "a": "Beyond seat licenses ($9.95, $29.95, or $39.95/user/mo with a 10-user floor on High-volume), Omega EDI charges $1 per VIN lookup, $0.05 per SMS, and $1–$2 per EDI transaction. At 1,000 VIN lookups, 2,500 SMS messages, and 750 EDI claims per month, usage charges hit $1,875–$2,625/mo—roughly 5× to 6.6× the $399.50 base seat minimum."
+    },
+    {
+      "q": "How much does adding SMS and voice cost on Urable?",
+      "a": "Urable's SMS/voice add-on is a flat +$35/mo (+$420/yr per shop). Added to base tiers, Express totals $105/mo ($1,260/yr), Pro totals $145/mo ($1,740/yr), and Enterprise totals $2,620/yr ($2,200 base plus $420 add-on)."
+    },
+    {
+      "q": "Is Sortly better on monthly or annual billing?",
+      "a": "Annual billing cuts Sortly's effective cost roughly in half: Advanced drops from $49/mo ($588/yr) to $24/mo ($288/yr, saving 51.0%), and Ultra drops from $149/mo ($1,788/yr) to $74/mo ($888/yr, saving 50.3%). Use Free (100 unique items) or one brief monthly test first, then switch to annual once you commit."
+    },
+    {
+      "q": "What are Zoho Inventory Standard's caps and extra-user price?",
+      "a": "Zoho Inventory Standard is listed at $29/mo annual per organization ($348/yr) and includes 500 orders, 3 users, and 2 locations. Extra users cost $7.50/mo each. A 10-user org still within 500 orders and 2 locations pays $81.50/mo ($978/yr)."
+    },
+    {
+      "q": "Does using a DVI or inspection checklist app satisfy legal DOT or mechanical safety sign-off?",
+      "a": "No. Software tools merely store inspection notes, checklists, and photos. They do not provide mechanical safety certification, brake or torque repair advice, vehicle inspection sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Urable Pricing",
+      "url": "https://urable.com/pricing/"
+    },
+    {
+      "label": "Mobile Tech RX Plans & Pricing",
+      "url": "https://www.mobiletechrx.com/plans/"
+    },
+    {
+      "label": "Omega EDI Pricing",
+      "url": "https://www.omegaedi.com/pricing/"
+    },
+    {
+      "label": "Fulcrum Pricing",
+      "url": "https://www.fulcrumapp.com/pricing/"
+    },
+    {
+      "label": "GoAudits Pricing",
+      "url": "https://goaudits.com/pricing/"
+    },
+    {
+      "label": "Sortly Pricing",
+      "url": "https://www.sortly.com/pricing/"
+    },
+    {
+      "label": "Zoho Inventory US Pricing",
+      "url": "https://www.zoho.com/us/inventory/pricing/"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bay-quail-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "bay-quail-dir-dev",
+      "routes": [
+        {
+          "pattern": "bayquail-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "5eef71b8cd5eb7e0d0c8ed22daea69af"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "bay-quail-dir-db-dev",
+          "database_id": "8bf967b7-4411-424c-954c-dc3f113d9c6c"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "bay-quail-dir",
+      "routes": [
+        {
+          "pattern": "bayquail.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "37 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "5eef71b8cd5eb7e0d0c8ed22daea69af"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "bay-quail-dir-db",
+          "database_id": "4fe4d157-fdb1-4319-8e6e-bfdc6fa577cf"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

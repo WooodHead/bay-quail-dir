@@ -1,0 +1,510 @@
+{
+  "slug": "open-source-garage-obd-and-fleet-audit-2026",
+  "title": "Open-Source Garage, OBD-II & Fleet Software Audit (2026)",
+  "subtitle": "Complete 2026-12-25 SPDX license, GitHub star, and maintenance freshness audit covering all 15 active catalog repositories (35,087 stars), the media-skipped frappe/erpnext repo (42,475 stars), and 4 excluded projects.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT mechanical safety certification, brake or torque repair advice, vehicle inspection sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice. The license comparison in this guide is general informational reference only and is NOT legal advice.",
+  "sections": [
+    {
+      "heading": "1. Audit Scope, Catalog Structure & Exact Counts",
+      "paragraphs": [
+        "Open-source software lets repair shops, fleet operators, and automotive tool builders eliminate recurring per-seat or per-vehicle license fees, yet free downloads carry real compliance and maintenance obligations. A repository with zero license file defaults to standard copyright protection, an AGPL-3.0 backend changes obligations if offered to external customers over a network, and a stagnant project leaves security bugs unpatched.",
+        "This audit reviews all 20 open-source automotive, diagnostics, parts-inventory, scheduling, and fleet repositories evaluated for BayQuail as of 2026-12-25. Inside the 159-platform BayQuail directory (35 shop-management, 42 fleet-accounting, 26 tire-collision, 40 dvi-estimating, and 16 oss-diagnostics), exactly 15 listings are active, clean-SPDX open-source repositories totaling 35,087 GitHub stars. The remaining 1 entry inside the oss-diagnostics category is modeled as a quote listing rather than a verified clean-SPDX repository.",
+        "Outside the 159 catalog cards, BayQuail tracks two transparent exception groups documented in full here: 1 active clean-SPDX repository excluded solely because automated live-preview capture was blocked (frappe/erpnext, 42,475 stars, GPL-3.0), and 4 repositories excluded for missing or ambiguous SPDX licenses or inactivity exceeding two years (1,777 combined stars). Together, all 20 audited repositories represent 79,339 GitHub stars."
+      ],
+      "bullets": [
+        "Surviving catalog OSS group: 15 repositories | 35,087 GitHub stars | all archived: false | clean SPDX identifiers (MIT, Apache-2.0, GPL-2.0, GPL-3.0, AGPL-3.0).",
+        "Media-skipped active clean-SPDX repo: 1 repository (frappe/erpnext) | 42,475 GitHub stars | excluded from the 159 catalog cards solely due to blocked preview capture.",
+        "Excluded license/staleness group: 4 repositories | 1,777 GitHub stars | flagged for NOASSERTION, NONE, or last push on 2023-01-30.",
+        "Total audit sample: 20 repositories | 79,339 combined GitHub stars verified as of 2026-12-25."
+      ]
+    },
+    {
+      "heading": "2. Complete Audit of All 15 Active Clean-SPDX Catalog Repositories (35,087 Stars)",
+      "paragraphs": [
+        "Every repository in the table below passes BayQuail's clean-SPDX screen, carries archived: false, and has local preview assets verified inside the 159-platform directory. Adding the 15 star counts together yields exactly 35,087 stars. Repository descriptions stay strictly aligned with each project's primary automotive, inventory, scheduling, tracking, or diagnostic role."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "BayQuail Slug",
+          "Stars",
+          "SPDX License",
+          "Last Push",
+          "Archived",
+          "Primary Role"
+        ],
+        "rows": [
+          [
+            "traccar/traccar",
+            "traccar-oss",
+            "8,420",
+            "Apache-2.0",
+            "2026-12-24",
+            "false",
+            "GPS tracking platform (self-hosted or managed)"
+          ],
+          [
+            "inventree/InvenTree",
+            "inventree-oss",
+            "8,257",
+            "MIT",
+            "2026-12-25",
+            "false",
+            "Inventory management system"
+          ],
+          [
+            "fleetbase/fleetbase",
+            "fleetbase-oss",
+            "5,185",
+            "AGPL-3.0",
+            "2026-12-24",
+            "false",
+            "Modular logistics & supply chain system"
+          ],
+          [
+            "alextselegidis/easyappointments",
+            "easyappointments-oss",
+            "4,566",
+            "GPL-3.0",
+            "2026-12-21",
+            "false",
+            "Self-hosted appointment scheduler"
+          ],
+          [
+            "hargata/lubelog",
+            "lubelogger-oss",
+            "3,035",
+            "MIT",
+            "2026-11-19",
+            "false",
+            "Vehicle maintenance & fuel mileage tracker"
+          ],
+          [
+            "brendan-w/python-OBD",
+            "python-obd-oss",
+            "1,350",
+            "GPL-2.0",
+            "2025-04-07",
+            "false",
+            "OBD-II serial module for engine data"
+          ],
+          [
+            "EdwinVW/pitstop",
+            "pitstop-oss",
+            "1,168",
+            "Apache-2.0",
+            "2026-12-25",
+            "false",
+            "Garage management architecture sample app"
+          ],
+          [
+            "meatpiHQ/wican-fw",
+            "wican-fw-oss",
+            "892",
+            "GPL-3.0",
+            "2026-12-18",
+            "false",
+            "Automotive diagnostics/firmware repository"
+          ],
+          [
+            "pylessard/python-udsoncan",
+            "udsoncan-oss",
+            "760",
+            "MIT",
+            "2026-10-26",
+            "false",
+            "Python UDS (ISO-14229) implementation"
+          ],
+          [
+            "provrb/obdium",
+            "obdium-oss",
+            "570",
+            "GPL-3.0",
+            "2026-12-22",
+            "false",
+            "Open-source on-board diagnostics software"
+          ],
+          [
+            "SenseiIssei/Caruspex",
+            "caruspex-oss",
+            "362",
+            "MIT",
+            "2026-12-25",
+            "false",
+            "Multi-brand open-source car diagnostics"
+          ],
+          [
+            "muki01/OBD2_K-line_Reader",
+            "obd2-kline-oss",
+            "285",
+            "GPL-3.0",
+            "2026-10-06",
+            "false",
+            "OBD2 K-line reader repository"
+          ],
+          [
+            "moshiur-hridoy/OdoDash",
+            "ododash-oss",
+            "129",
+            "MIT",
+            "2026-12-24",
+            "false",
+            "Self-hosted vehicle dashboard"
+          ],
+          [
+            "kosavan/mashina",
+            "mashina-oss",
+            "55",
+            "MIT",
+            "2026-12-24",
+            "false",
+            "Self-hosted car logbook & maintenance tracker"
+          ],
+          [
+            "dimitar-grigorov/GarageBuddy",
+            "garagebuddy-oss",
+            "53",
+            "MIT",
+            "2024-01-10",
+            "false",
+            "Open-source garage management system"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. License Mix, Star Concentration & Maintenance Freshness",
+      "paragraphs": [
+        "Looking closely at the 15 catalog repositories reveals heavy concentration at the top. The top two projects — traccar/traccar (8,420 stars) and inventree/InvenTree (8,257 stars) — represent 16,677 stars combined, or nearly half (47.5%) of the entire 35,087-star catalog pool. Adding fleetbase/fleetbase (5,185), alextselegidis/easyappointments (4,566), and hargata/lubelog (3,035) accounts for 29,463 stars across just five projects.",
+        "On license type, permissive terms lead both by repository count and by star share. Nine repositories carry MIT or Apache-2.0 licenses, holding 22,239 stars (63.4% of the 35,087 total). The remaining six repositories carry copyleft licenses (GPL-2.0, GPL-3.0, or AGPL-3.0) and represent 12,848 stars (36.6%).",
+        "Push-date freshness matters just as much as stars when evaluating whether a tool is safe to deploy in a live garage or fleet. Thirteen of the 15 surviving catalog projects pushed commits during 2026, including 9 pushed during the week ending 2026-12-25. Two projects warrant extra due diligence before production adoption: brendan-w/python-OBD last pushed on 2025-04-07, and dimitar-grigorov/GarageBuddy last pushed on 2024-01-10. Both remain unarchived with clean SPDX identifiers, yet buyers should test dependencies and security updates carefully before relying on them."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Catalog Repos",
+          "Combined Stars",
+          "Share of 35,087 Stars",
+          "Repositories Included"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "7",
+            "12,651",
+            "36.1%",
+            "InvenTree, lubelog, python-udsoncan, Caruspex, OdoDash, mashina, GarageBuddy"
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "9,588",
+            "27.3%",
+            "traccar, pitstop"
+          ],
+          [
+            "GPL-3.0",
+            "4",
+            "6,313",
+            "18.0%",
+            "easyappointments, wican-fw, obdium, OBD2_K-line_Reader"
+          ],
+          [
+            "AGPL-3.0",
+            "1",
+            "5,185",
+            "14.8%",
+            "fleetbase"
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "1,350",
+            "3.8%",
+            "python-OBD"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. The Media-Skipped Active Repository: frappe/erpnext (42,475 Stars)",
+      "paragraphs": [
+        "Directory totals can accidentally hide the largest open-source project in a market if automated screenshot pipelines hit anti-bot or preview blocks. BayQuail applies a strict rule requiring 1:1 verified local logos and previews for all 159 directory cards. Because preview capture was blocked for frappe/erpnext, it is excluded from the 159 cards and therefore excluded from the 35,087 catalog star count.",
+        "That exclusion is strictly operational, not a reflection of code quality, activity, or licensing. frappe/erpnext holds 42,475 GitHub stars — more than all 15 surviving catalog OSS repositories combined (35,087) — carries a clean GPL-3.0 SPDX license, remains unarchived, and pushed code on 2026-12-25. For larger repair groups, parts distributors, or fleet organizations needing integrated accounting, stock, purchasing, and workflow modules, ERPNext belongs on the evaluation shortlist alongside commercial ERP quotes."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "SPDX License",
+          "Last Push",
+          "Archived",
+          "Catalog Status",
+          "Reason Not in 159 Cards"
+        ],
+        "rows": [
+          [
+            "frappe/erpnext",
+            "42,475",
+            "GPL-3.0",
+            "2026-12-25",
+            "false",
+            "Media-skipped (Guide 4 only)",
+            "Blocked preview capture; clean SPDX and active"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. The 4 Excluded Repositories (Missing/Ambiguous Licenses or Staleness)",
+      "paragraphs": [
+        "Four additional automotive repositories were audited and intentionally excluded from the 159-platform BayQuail catalog. Every one of them still has archived: false on GitHub, which shows why simply filtering out archived repos is insufficient. Buyers need to inspect both SPDX license detection and recent commit timestamps before pulling a project into production."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "License Field",
+          "Last Push",
+          "Archived",
+          "Exclusion Reason"
+        ],
+        "rows": [
+          [
+            "openvehicles/Open-Vehicle-Monitoring-System-3",
+            "896",
+            "NOASSERTION",
+            "2026-12-25",
+            "false",
+            "Ambiguous SPDX license detection; requires manual legal text check"
+          ],
+          [
+            "akhilrex/hammond",
+            "590",
+            "AGPL-3.0",
+            "2023-01-30",
+            "false",
+            "Stale status (>2 years without pushes as of 2026-12-25)"
+          ],
+          [
+            "QBCoreStore/qbcorestore-garages",
+            "194",
+            "NONE",
+            "2025-03-18",
+            "false",
+            "No license detected (default copyright applies)"
+          ],
+          [
+            "Hazrat-Ali9/Car-Service-Frontend",
+            "97",
+            "NONE",
+            "2026-12-14",
+            "false",
+            "No license detected despite active commits"
+          ]
+        ]
+      },
+      "bullets": [
+        "Why NOASSERTION is not a ban on quality: openvehicles/Open-Vehicle-Monitoring-System-3 is actively maintained (pushed 2026-12-25, 896 stars). Automated SPDX scanners label a repo NOASSERTION when the license file combines multiple terms or uses non-standard formatting, so a human reviewer must read the actual repository license files before deploying it commercially.",
+        "Why NONE blocks commercial adoption: QBCoreStore/qbcorestore-garages and Hazrat-Ali9/Car-Service-Frontend show public code without a license grant. Being visible on GitHub does not grant permission to copy, modify, or deploy in business operations.",
+        "Why akhilrex/hammond was filtered out: Even though hammond carries a recognizable AGPL-3.0 license, its last push occurred on 2023-01-30 — nearly four years before this 2026-12-25 snapshot. Teams wanting an active self-hosted maintenance logbook typically evaluate hargata/lubelog (pushed 2026-11-19), kosavan/mashina (pushed 2026-12-24), or moshiur-hridoy/OdoDash (pushed 2026-12-24) instead."
+      ]
+    },
+    {
+      "heading": "6. Practical License Comparison: MIT / Apache-2.0 vs. GPL vs. AGPL vs. NONE (Not Legal Advice)",
+      "paragraphs": [
+        "Important notice: This section is general informational reference only and is NOT legal advice. Open-source obligations depend on how code is linked, modified, distributed, or hosted as a service, as well as jurisdiction-specific rules. Always consult a qualified attorney before building commercial software, redistributing hardware firmware, or launching a paid SaaS product using open-source components.",
+        "In plain operational terms, repair shops running software solely on internal servers face very different triggers than vendors who bundle code into paid devices or sell cloud access to outside customers. The comparison below summarizes the practical distinctions across the license types appearing in this audit."
+      ],
+      "table": {
+        "headers": [
+          "License Group",
+          "Examples in Audit",
+          "Internal Shop Use",
+          "Modified SaaS to Customers",
+          "Distributing Modified Code / Firmware",
+          "Key Practical Takeaway"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "InvenTree, lubelog, python-udsoncan, Caruspex, OdoDash, mashina, GarageBuddy",
+            "Broadly permitted with notice kept",
+            "Generally permitted with notice kept",
+            "Generally permitted with notice kept",
+            "Lowest friction for custom tools; keep copyright and license notice"
+          ],
+          [
+            "Apache-2.0",
+            "traccar, pitstop",
+            "Broadly permitted with notices",
+            "Generally permitted with notices",
+            "Permitted; note changes & retain notices",
+            "Similar flexibility to MIT plus explicit patent grant language"
+          ],
+          [
+            "GPL-2.0 / GPL-3.0",
+            "python-OBD (2.0); easyappointments, wican-fw, obdium, OBD2_K-line_Reader, erpnext (3.0)",
+            "Permitted internally",
+            "Running unmodified/internal SaaS normally does not trigger distribution alone (verify details)",
+            "Distributing modified binaries/firmware generally triggers source-sharing obligations",
+            "Read exact GPL version text carefully, especially for hardware firmware"
+          ],
+          [
+            "AGPL-3.0",
+            "fleetbase (catalog); hammond (excluded stale)",
+            "Permitted internally",
+            "Network interaction with modified code can trigger source offer obligation",
+            "Triggers source-sharing obligations on distribution",
+            "Plan carefully before customizing and offering as a hosted commercial service"
+          ],
+          [
+            "NOASSERTION / NONE",
+            "Open-Vehicle-Monitoring-System-3 (NOASSERTION); qbcorestore-garages & Car-Service-Frontend (NONE)",
+            "Unclear or unlicensed — risk of infringement",
+            "Do not assume permitted",
+            "Do not assume permitted",
+            "NOASSERTION requires reading full files; NONE grants no usage rights"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Free License vs. Paid SaaS Reality Check",
+      "paragraphs": [
+        "Open-source licensing sets the software fee to $0, which looks unbeatable beside commercial monthly quotes. Real total cost still depends on server hosting, encrypted backups, software upgrades, security patching, diagnostic adapter compatibility, and staff hours spent fixing setup issues when a shop bay is backed up.",
+        "When comparing self-hosted tools against verified 2026 USD rate cards in BayQuail, remember that several commercial categories now include generous $0 free tiers or modest entry prices that eliminate server administration completely:"
+      ],
+      "bullets": [
+        "Scheduling: Compare alextselegidis/easyappointments ($0 license, GPL-3.0) against Cal.com ($0 forever for individuals; $12/user/mo yearly on Teams; $28/user/mo yearly on Organizations).",
+        "Parts & inventory: Compare inventree/InvenTree ($0 license, MIT) against Sortly ($0 free up to 100 unique items; $24/mo annual Advanced; $74/mo annual Ultra) or Zoho Inventory ($29/mo Standard annual for 3 users and 2 locations).",
+        "Fleet maintenance logs: Compare hargata/lubelog ($0 license, MIT) against Fleetio Essential ($4/vehicle/mo annual, $5 monthly), MaintainX Free ($0 unlimited work orders), or Fiix Free ($0 up to 25 active PMs).",
+        "GPS tracking: Compare traccar/traccar ($0 license, Apache-2.0) against Linxup (from $25/vehicle/mo GPS, or $30/vehicle/mo bundle plus $69–$99 hardware). Note that hardware and cellular SIM connectivity still carry real external costs under self-hosted Traccar.",
+        "Full shop management reference: Note that EdwinVW/pitstop (Apache-2.0) is an architecture sample app rather than a turnkey garage suite, whereas commercial shop platforms publish rates such as Tekmetric ($179–$409/mo annual), AutoLeap ($179–$409/mo annual), Torque360 ($129–$309/mo annual), and Shopmonkey ($215–$449/mo annual)."
+      ]
+    },
+    {
+      "heading": "8. Due Diligence Checklist Before Deploying Open-Source Automotive Tools",
+      "paragraphs": [
+        "Use the checklist below before placing any repository from this audit into a production repair shop, mobile service van, or commercial product roadmap."
+      ],
+      "bullets": [
+        "Inspect the complete LICENSE file and third-party dependency tree rather than relying solely on a GitHub badge, especially for NOASSERTION, GPL, or AGPL repos.",
+        "Verify recent commit activity and release cadence: treat projects with older push dates like dimitar-grigorov/GarageBuddy (2024-01-10) and brendan-w/python-OBD (2025-04-07) carefully before betting mission-critical workflows on them.",
+        "Confirm project scope honestly: EdwinVW/pitstop is labeled as a sample application for software architecture concepts, not a ready-to-run billing system for paying customers.",
+        "Do not treat open-source OBD-II, UDS, or K-line code as certified diagnostic, safety, brake, torque, inspection sign-off, or emissions compliance equipment.",
+        "Separate vehicle-connected devices and self-hosted tracking servers from core point-of-sale networks, apply security patches promptly, and test backup restores regularly.",
+        "Note why major commercial names like Shop-Ware, Shop Boss, ALLDATA, Protractor, Mitchell 1, and Jobber do not appear in the 159 BayQuail catalog cards: they were omitted solely for blocked or missing live previews during the 2026-12-25 capture pass."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do the 15 active catalog OSS repositories sum to exactly 35,087 stars?",
+      "a": "Adding the verified 2026-12-25 GitHub star counts of traccar/traccar (8,420), inventree/InvenTree (8,257), fleetbase/fleetbase (5,185), alextselegidis/easyappointments (4,566), hargata/lubelog (3,035), brendan-w/python-OBD (1,350), EdwinVW/pitstop (1,168), meatpiHQ/wican-fw (892), pylessard/python-udsoncan (760), provrb/obdium (570), SenseiIssei/Caruspex (362), muki01/OBD2_K-line_Reader (285), moshiur-hridoy/OdoDash (129), kosavan/mashina (55), and dimitar-grigorov/GarageBuddy (53) totals exactly 35,087 stars."
+    },
+    {
+      "q": "Why is frappe/erpnext (42,475 stars) excluded from the 159 BayQuail catalog cards?",
+      "a": "frappe/erpnext passes BayQuail's clean-SPDX (GPL-3.0) and activity checks (pushed 2026-12-25, archived: false). It was excluded from the 159 catalog cards solely because automated preview capture was blocked, so it is documented transparently here in Guide 4 instead."
+    },
+    {
+      "q": "Why are NOASSERTION and NONE license flags treated differently?",
+      "a": "This is informational only and not legal advice: NOASSERTION means an automated scanner could not classify the license text cleanly (as with openvehicles/Open-Vehicle-Monitoring-System-3, which requires manual review of its full license files). NONE means no license file was detected (as with QBCoreStore/qbcorestore-garages and Hazrat-Ali9/Car-Service-Frontend), leaving default copyright intact without an explicit grant to use or modify."
+    },
+    {
+      "q": "How does AGPL-3.0 differ from GPL-3.0 for a company building a hosted garage tool?",
+      "a": "This is informational only and not legal advice: GPL-3.0 obligations are traditionally triggered upon distributing modified software or firmware copies, whereas AGPL-3.0 extends source-offer obligations to users interacting with modified software over a network. Always have qualified counsel review your deployment model before customizing fleetbase/fleetbase for commercial SaaS."
+    },
+    {
+      "q": "Why was akhilrex/hammond excluded while GarageBuddy and python-OBD remained in the catalog?",
+      "a": "akhilrex/hammond last pushed code on 2023-01-30 and was excluded for staleness (>2 years without pushes). brendan-w/python-OBD (2025-04-07) and dimitar-grigorov/GarageBuddy (2024-01-10) remain unarchived inside the 15 catalog repos, though buyers should still verify their maintenance status and dependencies before production use."
+    },
+    {
+      "q": "When is self-hosted open source clearly worth considering over paid SaaS?",
+      "a": "Self-hosting makes the most sense when you have internal technical staff to run servers and backups, want full data ownership, or have high seat/vehicle counts where commercial fees add up quickly — for example replacing paid GPS software with traccar/traccar or parts tracking with inventree/InvenTree. Small shops without IT staff often come out ahead using $0 freemium tiers like MaintainX Free, Fiix Free, Sortly Free, or Cal.com Free."
+    }
+  ],
+  "sources": [
+    {
+      "label": "traccar/traccar GitHub Repository (8,420 stars, Apache-2.0)",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "inventree/InvenTree GitHub Repository (8,257 stars, MIT)",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "fleetbase/fleetbase GitHub Repository (5,185 stars, AGPL-3.0)",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "alextselegidis/easyappointments GitHub Repository (4,566 stars, GPL-3.0)",
+      "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+      "label": "hargata/lubelog GitHub Repository (3,035 stars, MIT)",
+      "url": "https://github.com/hargata/lubelog"
+    },
+    {
+      "label": "brendan-w/python-OBD GitHub Repository (1,350 stars, GPL-2.0)",
+      "url": "https://github.com/brendan-w/python-OBD"
+    },
+    {
+      "label": "EdwinVW/pitstop GitHub Repository (1,168 stars, Apache-2.0)",
+      "url": "https://github.com/EdwinVW/pitstop"
+    },
+    {
+      "label": "meatpiHQ/wican-fw GitHub Repository (892 stars, GPL-3.0)",
+      "url": "https://github.com/meatpiHQ/wican-fw"
+    },
+    {
+      "label": "pylessard/python-udsoncan GitHub Repository (760 stars, MIT)",
+      "url": "https://github.com/pylessard/python-udsoncan"
+    },
+    {
+      "label": "provrb/obdium GitHub Repository (570 stars, GPL-3.0)",
+      "url": "https://github.com/provrb/obdium"
+    },
+    {
+      "label": "SenseiIssei/Caruspex GitHub Repository (362 stars, MIT)",
+      "url": "https://github.com/SenseiIssei/Caruspex"
+    },
+    {
+      "label": "muki01/OBD2_K-line_Reader GitHub Repository (285 stars, GPL-3.0)",
+      "url": "https://github.com/muki01/OBD2_K-line_Reader"
+    },
+    {
+      "label": "moshiur-hridoy/OdoDash GitHub Repository (129 stars, MIT)",
+      "url": "https://github.com/moshiur-hridoy/OdoDash"
+    },
+    {
+      "label": "kosavan/mashina GitHub Repository (55 stars, MIT)",
+      "url": "https://github.com/kosavan/mashina"
+    },
+    {
+      "label": "dimitar-grigorov/GarageBuddy GitHub Repository (53 stars, MIT)",
+      "url": "https://github.com/dimitar-grigorov/GarageBuddy"
+    },
+    {
+      "label": "frappe/erpnext GitHub Repository (42,475 stars, GPL-3.0, media-skipped)",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "label": "openvehicles/Open-Vehicle-Monitoring-System-3 (896 stars, NOASSERTION, excluded)",
+      "url": "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3"
+    },
+    {
+      "label": "akhilrex/hammond (590 stars, AGPL-3.0, stale 2023-01-30, excluded)",
+      "url": "https://github.com/akhilrex/hammond"
+    },
+    {
+      "label": "QBCoreStore/qbcorestore-garages (194 stars, NONE, excluded)",
+      "url": "https://github.com/QBCoreStore/qbcorestore-garages"
+    },
+    {
+      "label": "Hazrat-Ali9/Car-Service-Frontend (97 stars, NONE, excluded)",
+      "url": "https://github.com/Hazrat-Ali9/Car-Service-Frontend"
+    }
+  ]
+}

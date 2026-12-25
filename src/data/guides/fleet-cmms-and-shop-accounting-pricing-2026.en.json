@@ -1,0 +1,550 @@
+{
+  "slug": "fleet-cmms-and-shop-accounting-pricing-2026",
+  "title": "Fleet CMMS, Routing, Accounting & GPS Pricing Guide (2026)",
+  "subtitle": "Side-by-side 2026 USD rate audit of 11 verified fleet maintenance, last-mile routing, telematics, scheduling, payroll, and accounting platforms, with exact 10-, 25-, and 100-vehicle cost math.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT mechanical safety certification, brake or torque repair advice, vehicle inspection sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice.",
+  "sections": [
+    {
+      "heading": "1. Scope and How to Read This 2026 Pricing Audit",
+      "paragraphs": [
+        "Software budgets for fleets, mobile mechanics, and multi-bay auto repair operations rarely come from a single subscription. A typical business combines vehicle maintenance tracking, technician scheduling, payroll, general accounting, customer booking, route dispatch, and GPS or dash-cam telematics. Because vendors charge using completely different billing units, comparing sticker prices side by side without normalizing volume produces misleading budgets.",
+        "This guide audits all 11 platforms in the BayQuail fleet-accounting category that publish verified 2026 USD rate cards as of December 25, 2026. Across the full BayQuail catalog of 159 verified platforms, 42 belong to fleet-accounting, 35 to shop-management, 40 to dvi-estimating, 26 to tire-collision, and 16 to oss-diagnostics. Only 28 commercial and freemium tools across all categories publish verifiable public USD rate cards (23 commercial plus 5 freemium), while 116 platforms rely on custom quotes and 15 are active clean-SPDX open-source repositories.",
+        "Every dollar figure, minimum seat or asset floor, promotional discount note, hardware price range, and official pricing link in this report reflects published vendor rates verified on 2026-12-25. Where a vendor lists only an annual rate or omits a monthly delivery cap, this guide states that limitation directly rather than filling the gap with estimates."
+      ],
+      "bullets": [
+        "Per-vehicle or per-asset billing (Fleetio, RTA Fleet, Linxup): Monthly spend scales with fleet size, though asset minimums can lock small operators into enterprise-sized bills.",
+        "Per-user or per-driver billing (Fiix, MaintainX, Cal.com, Deputy, OptimoRoute, Detrack): Spend scales with active logins or driver apps, which favors vehicle-heavy fleets operated by lean office teams.",
+        "Flat tier or delivery-volume billing (Xero, Onfleet): Spend stays flat inside an organization tier or monthly delivery allowance, which favors predictable back-office accounting or dense courier dispatch.",
+        "Hybrid base plus add-on fees (Deputy payroll, Linxup hardware, Fleetio equipment add-on): Secondary charges often exceed the headline software rate during Year 1 or across larger rosters."
+      ]
+    },
+    {
+      "heading": "2. All 11 Verified 2026 USD Rate Cards at a Glance",
+      "paragraphs": [
+        "The table below consolidates every verified USD rate card audited in this guide. Keep the pricing model label in mind when building spreadsheets: freemium platforms let small teams begin at $0, whereas commercial tools require paid subscriptions from day one. Annual commitments generally lower monthly software rates, but buyers should verify exact annual versus monthly availability for each tier before signing."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Catalog Unit",
+          "Published 2026 USD Rates",
+          "Minimums, Add-Ons & Key Limits"
+        ],
+        "rows": [
+          [
+            "Fleetio",
+            "Commercial",
+            "flat_tier (per vehicle)",
+            "Essential $4/veh/mo ann ($5 mo); Professional $7/veh/mo ann; Premium $10/veh/mo ann",
+            "Equipment add-on from $0.50/piece/mo; monthly rate listed only for Essential"
+          ],
+          [
+            "RTA Fleet",
+            "Commercial",
+            "flat_tier (per asset)",
+            "$6/asset/mo, $8/asset/mo, or $11/asset/mo tiers (billed annually)",
+            "100-asset minimum; unlimited users included"
+          ],
+          [
+            "Fiix",
+            "Freemium",
+            "per_user",
+            "Free $0; Basic $45/user/mo; Professional $75/user/mo",
+            "Free capped at 25 active PMs with limited users; billing-cycle split not specified"
+          ],
+          [
+            "MaintainX",
+            "Freemium",
+            "per_user",
+            "Free $0; Essential $20/user/mo ann ($25 mo); Premium $65/user/mo ann ($75 mo)",
+            "Free tier includes unlimited work orders"
+          ],
+          [
+            "Xero",
+            "Commercial",
+            "flat_tier (per org)",
+            "Early $27/mo; Growing $59/mo; Established $97/mo (regular US monthly)",
+            "Frequent 80% off first-3-month promos; budget regular rates for Year 2+"
+          ],
+          [
+            "Cal.com",
+            "Freemium",
+            "per_user",
+            "Free $0 forever (individuals); Teams $12/user/mo yearly; Organizations $28/user/mo yearly",
+            "Free tier is individual only; paid rates quoted yearly"
+          ],
+          [
+            "Deputy",
+            "Commercial",
+            "per_user",
+            "Scheduling & time tracking: $5/user/mo, $6.50/user/mo, or $9/user/mo",
+            "Payroll add-on: $49/mo base + $8/user/mo"
+          ],
+          [
+            "Onfleet",
+            "Commercial",
+            "flat_tier (volume)",
+            "Launch from $619/mo; Scale from $1,349/mo; Enterprise from $3,099/mo",
+            "Scale lists 5,000 deliveries; Launch/Enterprise caps not specified in summary"
+          ],
+          [
+            "OptimoRoute",
+            "Commercial",
+            "per_user (per driver)",
+            "Lite $35.10/driver/mo ann; Pro $44.10/driver/mo ann ($49 mo)",
+            "Monthly price listed for Pro ($49); billed per driver"
+          ],
+          [
+            "Detrack",
+            "Commercial",
+            "per_user (per driver app)",
+            "Pro $29/mo ($26.10 ann, 10% off); Advanced $39/mo",
+            "5 office users free; annual discount noted specifically for Pro"
+          ],
+          [
+            "Linxup",
+            "Commercial",
+            "flat_tier (per vehicle)",
+            "GPS tracking from $25/veh/mo; dash cam/bundle $30/veh/mo",
+            "Bundle adds $69–$99 hardware per vehicle"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Per-Vehicle Fleet Software vs. 100-Asset Minimums (Fleetio, RTA Fleet, Linxup)",
+      "paragraphs": [
+        "Among the 11 verified vendors, Fleetio, RTA Fleet, and Linxup tie recurring cost directly to vehicles or tracked assets. That alignment feels intuitive to fleet managers until minimum commitments and hardware expenses enter the calculation.",
+        "Fleetio scales smoothly from small fleets to 100+ vehicles because there is no 100-asset floor listed in its published rate summary. Annual billing runs $4, $7, or $10 per vehicle per month, and Essential also lists a $5 monthly option. Operations tracking trailers, lifts, or shop equipment separately must factor in the equipment add-on starting at $0.50 per piece per month.",
+        "RTA Fleet takes the opposite commercial posture. Every published tier ($6, $8, or $11 per asset per month, billed annually) includes unlimited users, removing seat-count friction when drivers, mechanics, and managers all log into the system. However, the 100-asset minimum creates a steep floor for smaller operators. A 10-vehicle fleet buying the $6 entry tier still pays $600 per month ($7,200 per year), translating to an effective $60 per vehicle per month. At 25 vehicles, the effective rate drops to $24 per vehicle per month. Only once the fleet reaches 100 assets does the invoice match the headline $6, $8, or $11 unit price.",
+        "Linxup belongs in a separate telematics budget line rather than replacing a maintenance CMMS, because its base rate from $25 per vehicle per month funds GPS tracking hardware and connectivity rather than work-order management. Moving to the dash cam or bundle tier raises recurring fees to $30 per vehicle per month plus $69 to $99 in hardware per unit. At 100 vehicles, recurring GPS tracking alone costs $30,000 per year, while the dash-cam bundle reaches $36,000 per year before hardware, or $42,900 to $45,900 in Year 1 including hardware."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "10 Vehicles (Mo / Yr)",
+          "25 Vehicles (Mo / Yr)",
+          "100 Vehicles (Mo / Yr)",
+          "Effective $/Veh/Mo (10 / 25 / 100)"
+        ],
+        "rows": [
+          [
+            "Fleetio Essential (annual)",
+            "$40 / $480",
+            "$100 / $1,200",
+            "$400 / $4,800",
+            "$4.00 / $4.00 / $4.00"
+          ],
+          [
+            "Fleetio Essential (monthly)",
+            "$50 / $600",
+            "$125 / $1,500",
+            "$500 / $6,000",
+            "$5.00 / $5.00 / $5.00"
+          ],
+          [
+            "Fleetio Professional (annual)",
+            "$70 / $840",
+            "$175 / $2,100",
+            "$700 / $8,400",
+            "$7.00 / $7.00 / $7.00"
+          ],
+          [
+            "Fleetio Premium (annual)",
+            "$100 / $1,200",
+            "$250 / $3,000",
+            "$1,000 / $12,000",
+            "$10.00 / $10.00 / $10.00"
+          ],
+          [
+            "RTA Fleet $6 tier (ann, 100-min)",
+            "$600 / $7,200",
+            "$600 / $7,200",
+            "$600 / $7,200",
+            "$60.00 / $24.00 / $6.00"
+          ],
+          [
+            "RTA Fleet $8 tier (ann, 100-min)",
+            "$800 / $9,600",
+            "$800 / $9,600",
+            "$800 / $9,600",
+            "$80.00 / $32.00 / $8.00"
+          ],
+          [
+            "RTA Fleet $11 tier (ann, 100-min)",
+            "$1,100 / $13,200",
+            "$1,100 / $13,200",
+            "$1,100 / $13,200",
+            "$110.00 / $44.00 / $11.00"
+          ],
+          [
+            "Linxup GPS tracking (base)",
+            "$250 / $3,000",
+            "$625 / $7,500",
+            "$2,500 / $30,000",
+            "$25.00 / $25.00 / $25.00"
+          ],
+          [
+            "Linxup bundle (recurring only)",
+            "$300 / $3,600",
+            "$750 / $9,000",
+            "$3,000 / $36,000",
+            "$30.00 / $30.00 / $30.00"
+          ],
+          [
+            "Linxup bundle + HW Year 1",
+            "$4,290–$4,590 yr",
+            "$10,725–$11,475 yr",
+            "$42,900–$45,900 yr",
+            "$35.75–$38.25 equiv/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Per-User CMMS Alternatives: Fiix vs. MaintainX",
+      "paragraphs": [
+        "General-purpose CMMS tools such as Fiix and MaintainX bill by user seat rather than vehicle count. That difference can reverse the cost ranking depending on your ratio of vehicles to staff logins. Both platforms also offer genuine $0 freemium tiers, letting an emerging shop or small maintenance crew validate digital work orders before entering a paid contract.",
+        "Fiix offers a $0 tier limited to 25 active preventive maintenance schedules and limited users. Paid tiers step sharply to $45 per user per month on Basic and $75 per user per month on Professional. Note that the verified pricing summary does not split annual versus monthly figures for Fiix, so buyers should confirm billing term requirements during procurement.",
+        "MaintainX includes unlimited work orders on its $0 free plan, removing the 25-PM ceiling seen on Fiix Free. Paid seats start much lower on Essential at $20 per user per month billed annually ($25 monthly), then climb to $65 per user per month annually ($75 monthly) on Premium. For teams needing only a handful of full-access mechanics and managers, MaintainX Essential frequently undercuts both Fiix Basic and per-vehicle fleet systems on large asset counts.",
+        "The table below uses illustrative seat counts of 3, 5, and 10 paid users rather than assuming a fixed fleet-to-staff ratio. Compare these totals directly against the Fleetio and RTA Fleet rows in Section 3 using your own headcount."
+      ],
+      "table": {
+        "headers": [
+          "CMMS Platform & Tier",
+          "3 Users (Mo / Yr)",
+          "5 Users (Mo / Yr)",
+          "10 Users (Mo / Yr)",
+          "Free Tier Scope"
+        ],
+        "rows": [
+          [
+            "Fiix Free",
+            "$0 / $0",
+            "$0 / $0",
+            "Limited users cap",
+            "25 active PMs, limited users"
+          ],
+          [
+            "Fiix Basic ($45/user/mo)",
+            "$135 / $1,620",
+            "$225 / $2,700",
+            "$450 / $5,400",
+            "N/A (paid tier)"
+          ],
+          [
+            "Fiix Professional ($75/user/mo)",
+            "$225 / $2,700",
+            "$375 / $4,500",
+            "$750 / $9,000",
+            "N/A (paid tier)"
+          ],
+          [
+            "MaintainX Free",
+            "$0 / $0",
+            "$0 / $0",
+            "$0 / $0",
+            "Unlimited work orders"
+          ],
+          [
+            "MaintainX Essential (ann $20)",
+            "$60 / $720",
+            "$100 / $1,200",
+            "$200 / $2,400",
+            "N/A (paid tier)"
+          ],
+          [
+            "MaintainX Essential (mo $25)",
+            "$75 / $900",
+            "$125 / $1,500",
+            "$250 / $3,000",
+            "N/A (paid tier)"
+          ],
+          [
+            "MaintainX Premium (ann $65)",
+            "$195 / $2,340",
+            "$325 / $3,900",
+            "$650 / $7,800",
+            "N/A (paid tier)"
+          ],
+          [
+            "MaintainX Premium (mo $75)",
+            "$225 / $2,700",
+            "$375 / $4,500",
+            "$750 / $9,000",
+            "N/A (paid tier)"
+          ]
+        ]
+      },
+      "bullets": [
+        "When per-user beats per-vehicle: Suppose 5 staff members manage 100 vehicles. MaintainX Essential annual costs $100/mo ($1,200/yr) and Fiix Basic costs $225/mo ($2,700/yr), whereas Fleetio Essential annual costs $400/mo ($4,800/yr) and RTA Fleet $6 tier costs $600/mo ($7,200/yr).",
+        "When per-vehicle beats per-user: Suppose 10 mechanics and managers maintain 25 vehicles. Fleetio Professional annual costs $175/mo ($2,100/yr), beating MaintainX Essential annual ($200/mo), Fiix Basic ($450/mo), and MaintainX Premium annual ($650/mo).",
+        "When unlimited users win: RTA Fleet's unlimited-user license becomes cost-effective only near or above 100 assets, or when dozens of technicians and drivers need logins that would otherwise multiply per-seat CMMS bills."
+      ]
+    },
+    {
+      "heading": "5. Delivery Routing & Mobile Dispatch: Flat Volume vs. Per-Driver Pricing",
+      "paragraphs": [
+        "Parts wholesalers, tire distributors, towing shuttles, and mobile repair vans need route optimization and proof-of-delivery tracking rather than bay scheduling alone. BayQuail's verified rate cards split this category cleanly between Onfleet's flat delivery-volume tiers and the per-driver pricing of OptimoRoute and Detrack.",
+        "Onfleet charges flat monthly packages starting from $619/mo on Launch, $1,349/mo on Scale (explicitly listing 5,000 deliveries), and $3,099/mo on Enterprise. Flat-tier billing protects margins when dozens of drivers or independent couriers share a moderate total drop count, because adding a part-time driver does not trigger a new seat fee. Note that exact delivery ceilings for Launch and Enterprise are not stated in the verified summary, so buyers should confirm overage rules before choosing those tiers.",
+        "OptimoRoute and Detrack bill per active driver or driver app. OptimoRoute charges $35.10 per driver per month annually on Lite and $44.10 annually ($49 monthly) on Pro. Detrack offers a lower entry point at $29 per driver app per month ($26.10 annually after its 10% discount) on Pro and $39 monthly on Advanced, while throwing in 5 free office user accounts.",
+        "The table below compares 10, 25, and 100 active drivers (matching a 1-driver-per-vehicle assumption for illustration) against Onfleet's flat tier prices."
+      ],
+      "table": {
+        "headers": [
+          "Routing Platform & Tier",
+          "10 Drivers (Mo / Yr)",
+          "25 Drivers (Mo / Yr)",
+          "100 Drivers (Mo / Yr)",
+          "Billing Note"
+        ],
+        "rows": [
+          [
+            "Detrack Pro (annual, 10% off)",
+            "$261.00 / $3,132",
+            "$652.50 / $7,830",
+            "$2,610.00 / $31,320",
+            "5 office users free"
+          ],
+          [
+            "Detrack Pro (monthly)",
+            "$290.00 / $3,480",
+            "$725.00 / $8,700",
+            "$2,900.00 / $34,800",
+            "5 office users free"
+          ],
+          [
+            "Detrack Advanced (monthly)",
+            "$390.00 / $4,680",
+            "$975.00 / $11,700",
+            "$3,900.00 / $46,800",
+            "5 office users free; ann rate unlisted"
+          ],
+          [
+            "OptimoRoute Lite (annual)",
+            "$351.00 / $4,212",
+            "$877.50 / $10,530",
+            "$3,510.00 / $42,120",
+            "Annual billing rate listed"
+          ],
+          [
+            "OptimoRoute Pro (annual)",
+            "$441.00 / $5,292",
+            "$1,102.50 / $13,230",
+            "$4,410.00 / $52,920",
+            "Annual billing saves vs $49 mo"
+          ],
+          [
+            "OptimoRoute Pro (monthly)",
+            "$490.00 / $5,880",
+            "$1,225.00 / $14,700",
+            "$4,900.00 / $58,800",
+            "Monthly billing"
+          ],
+          [
+            "Onfleet Launch (flat tier)",
+            "$619.00 / $7,428",
+            "$619.00 / $7,428",
+            "$619.00 / $7,428",
+            "From $619/mo; cap not specified"
+          ],
+          [
+            "Onfleet Scale (flat tier)",
+            "$1,349.00 / $16,188",
+            "$1,349.00 / $16,188",
+            "$1,349.00 / $16,188",
+            "From $1,349/mo for 5,000 deliveries"
+          ],
+          [
+            "Onfleet Enterprise (flat tier)",
+            "$3,099.00 / $37,188",
+            "$3,099.00 / $37,188",
+            "$3,099.00 / $37,188",
+            "From $3,099/mo; cap not specified"
+          ]
+        ]
+      },
+      "bullets": [
+        "10 drivers: Every Detrack and OptimoRoute tier ($261 to $490/mo) costs less than Onfleet Launch ($619/mo).",
+        "25 drivers: Detrack Pro annual ($652.50/mo) and monthly ($725/mo) sit just above Onfleet Launch ($619/mo), while OptimoRoute Lite ($877.50/mo) and Pro ($1,102.50 to $1,225/mo) cost less than Onfleet Scale ($1,349/mo).",
+        "100 drivers: Assuming total drops stay within 5,000 deliveries per month, Onfleet Scale ($1,349/mo) undercuts Detrack Pro annual ($2,610/mo) by $1,261/mo and OptimoRoute Pro annual ($4,410/mo) by $3,061/mo. Confirm delivery overage fees before migrating high-volume routes."
+      ]
+    },
+    {
+      "heading": "6. Accounting, Booking & Payroll Add-On Fees (Xero, Cal.com, Deputy)",
+      "paragraphs": [
+        "Even a single-bay shop or fleet yard needs reliable bookkeeping, customer appointment scheduling, and shift timekeeping. Xero, Cal.com, and Deputy all publish clear 2026 USD pricing, yet each carries a distinct budgeting trap worth modeling before committing.",
+        "Xero lists regular US monthly rates of $27 (Early), $59 (Growing), and $97 (Established). Because Xero frequently runs 80%-off promotions for the first 3 months, buyers often anchor on $5.40, $11.80, or $19.40 per month. Over a full first year, that promo reduces cash outlay by only $64.80 (Early), $141.60 (Growing), or $232.80 (Established). Annual steady-state budgets from Year 2 onward should always use the regular figures: $324, $708, or $1,164 per year.",
+        "Cal.com handles customer-facing bay bookings or fleet drop-off slots at $0 forever for individual accounts. Multi-user shops pay $12 per user per month yearly on Teams or $28 per user per month yearly on Organizations. Notice how modest that cost stays compared to full shop suites if a fleet garage only needs shared intake scheduling.",
+        "Deputy looks inexpensive at first glance because core scheduling and time tracking cost $5, $6.50, or $9 per user per month. Adding Deputy Payroll, however, introduces a $49 per month base fee plus $8 per user per month. For a 10-person team on the $5 scheduling tier, the payroll add-on ($129/mo) is more than double the core scheduling software ($50/mo), lifting the combined monthly bill to $179/mo ($2,148/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Component",
+          "5 Users (Mo / Yr)",
+          "10 Users (Mo / Yr)",
+          "25 Users (Mo / Yr)",
+          "Key Fee Structure"
+        ],
+        "rows": [
+          [
+            "Xero Early (flat org, reg)",
+            "$27.00 / $324",
+            "$27.00 / $324",
+            "$27.00 / $324",
+            "Y1 w/ 80% 3-mo promo: $259.20"
+          ],
+          [
+            "Xero Growing (flat org, reg)",
+            "$59.00 / $708",
+            "$59.00 / $708",
+            "$59.00 / $708",
+            "Y1 w/ 80% 3-mo promo: $566.40"
+          ],
+          [
+            "Xero Established (flat org, reg)",
+            "$97.00 / $1,164",
+            "$97.00 / $1,164",
+            "$97.00 / $1,164",
+            "Y1 w/ 80% 3-mo promo: $931.20"
+          ],
+          [
+            "Cal.com Teams (yearly)",
+            "$60.00 / $720",
+            "$120.00 / $1,440",
+            "$300.00 / $3,600",
+            "Individual tier is $0 forever"
+          ],
+          [
+            "Cal.com Organizations (yearly)",
+            "$140.00 / $1,680",
+            "$280.00 / $3,360",
+            "$700.00 / $8,400",
+            "Billed yearly per user"
+          ],
+          [
+            "Deputy $5 core + Payroll",
+            "$114.00 / $1,368",
+            "$179.00 / $2,148",
+            "$374.00 / $4,488",
+            "$25/$50/$125 core + ($49+$8/u)"
+          ],
+          [
+            "Deputy $6.50 core + Payroll",
+            "$121.50 / $1,458",
+            "$194.00 / $2,328",
+            "$411.50 / $4,938",
+            "$32.50/$65/$162.50 core + ($49+$8/u)"
+          ],
+          [
+            "Deputy $9 core + Payroll",
+            "$134.00 / $1,608",
+            "$219.00 / $2,628",
+            "$474.00 / $5,688",
+            "$45/$90/$225 core + ($49+$8/u)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Illustrative Combined Stacks for 10, 25, and 100 Vehicles",
+      "paragraphs": [
+        "Most operators buy three to five focused subscriptions instead of one mega-platform. To show how costs compound in practice, the examples below combine verified 2026 USD rates using explicit illustrative assumptions. Adjust the user counts and add-ons to reflect your actual shop roster.",
+        "One clear pattern stands out immediately: GPS and dash-cam telematics (Linxup) dwarf maintenance software, accounting, and scheduling at every fleet size. For a 100-vehicle fleet, Fleetio Professional ($700/mo), Xero Established ($97/mo), and Deputy $6.50 plus Payroll for 25 staff ($411.50/mo) total $1,208.50/mo — less than half of Linxup's base GPS tracking fee alone ($2,500/mo)."
+      ],
+      "bullets": [
+        "10-vehicle lean stack (illustrative: 5 staff on Deputy/Cal.com, Fleetio Essential ann, Xero Early reg, no GPS): Fleetio $40 + Xero $27 + Deputy $5 core with Payroll $114 = $181/mo ($2,172/yr). Adding Linxup base GPS ($250/mo) raises total monthly software to $431/mo ($5,172/yr).",
+        "25-vehicle growing stack (illustrative: 10 staff, Fleetio Pro ann, Xero Growing reg, Deputy $6.50 + Payroll, Detrack Pro ann for 25 drivers): Fleetio $175 + Xero $59 + Deputy $194 + Detrack $652.50 = $1,080.50/mo ($12,966/yr). Adding Linxup base GPS ($625/mo) brings the stack to $1,705.50/mo ($20,466/yr).",
+        "100-vehicle commercial stack (illustrative: 25 staff, RTA Fleet $8 tier ann, Xero Established reg, Deputy $6.50 + Payroll, Onfleet Scale 5,000 deliveries): RTA $800 + Xero $97 + Deputy $411.50 + Onfleet $1,349 = $2,657.50/mo ($31,890/yr). Adding Linxup dash-cam bundles ($3,000/mo + $6,900–$9,900 HW) pushes Year 1 cash outlay to $74,790–$77,790.",
+        "Free-first maintenance pilot option: Before paying for Fleetio or RTA Fleet, small shops can test workflows on MaintainX Free ($0, unlimited work orders), Fiix Free ($0, up to 25 active PMs), and Cal.com Free ($0 for one scheduler), pairing them with Xero Early ($27/mo regular) once invoicing begins."
+      ]
+    },
+    {
+      "heading": "8. Procurement Checklist and Common Budget Mistakes",
+      "paragraphs": [
+        "Before approving an annual order form, double-check five recurring traps across fleet CMMS, routing, and accounting software. Remember also that 116 of the 159 tools in BayQuail use custom quotes rather than public rate cards, so these 11 verified benchmarks serve as strong negotiation anchors when reviewing non-public proposals."
+      ],
+      "bullets": [
+        "Check minimum asset and seat floors: RTA Fleet's 100-asset minimum turns a $6 headline rate into $600/mo minimum ($7,200/yr). Confirm whether trailer, dolly, or forklift counts qualify toward the minimum or require separate add-on pricing (such as Fleetio's $0.50/piece/mo equipment add-on).",
+        "Separate recurring SaaS from Year 1 hardware: On Linxup bundles, $69–$99 hardware per vehicle adds $1,725–$2,475 at 25 vehicles and $6,900–$9,900 at 100 vehicles on top of $30/vehicle/mo recurring fees.",
+        "Strip out introductory promos in steady-state budgets: Model Xero at $27, $59, or $97/mo rather than the 80%-off first-3-month promo so cash flow forecasts do not jump sharply in month four.",
+        "Count back-office payroll base fees separately: Deputy's $49/mo base + $8/user/mo payroll add-on can exceed the base scheduling charge on teams of 5 to 25 employees.",
+        "Verify billing-cycle locks and delivery caps: Check exact delivery limits on Onfleet Launch and Enterprise, confirm whether Fiix quotes annual-only terms for $45/$75/user/mo, and ask Detrack whether Advanced offers an annual discount comparable to Pro's 10% reduction."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does RTA Fleet cost $600/mo even if a business only owns 10 vehicles?",
+      "a": "RTA Fleet publishes $6, $8, and $11 per asset per month tiers billed annually, with a 100-asset minimum and unlimited users. Any operation with fewer than 100 assets still pays for 100 assets, so the floor is $600/mo ($7,200/yr) on the $6 tier, $800/mo ($9,600/yr) on $8, and $1,100/mo ($13,200/yr) on $11."
+    },
+    {
+      "q": "How do Fleetio and RTA Fleet compare at 100 vehicles?",
+      "a": "At 100 vehicles billed annually, Fleetio charges $400/mo (Essential), $700/mo (Professional), or $1,000/mo (Premium), while RTA Fleet charges $600/mo ($6 tier), $800/mo ($8 tier), or $1,100/mo ($11 tier). RTA includes unlimited users at all three tiers; Fleetio also lists equipment tracking from $0.50/piece/mo."
+    },
+    {
+      "q": "Is Fiix Free or MaintainX Free better for starting a maintenance program?",
+      "a": "Both offer $0 entry tiers. Fiix Free caps usage at 25 active preventive maintenance schedules with limited users, whereas MaintainX Free allows unlimited work orders. When upgrading to paid seats, MaintainX Essential ($20/user/mo annual, $25 monthly) starts well below Fiix Basic ($45/user/mo)."
+    },
+    {
+      "q": "When does Onfleet flat-tier pricing beat per-driver routing tools like Detrack or OptimoRoute?",
+      "a": "For 10 drivers, Detrack ($261–$390/mo) and OptimoRoute ($351–$490/mo) are cheaper than Onfleet Launch (from $619/mo). At 100 drivers, if monthly volume fits inside Onfleet Scale's 5,000 deliveries ($1,349/mo), Onfleet costs far less than Detrack Pro annual ($2,610/mo) or OptimoRoute Pro annual ($4,410/mo). Always verify exact delivery caps and overage pricing."
+    },
+    {
+      "q": "How much does Deputy Payroll actually add to the scheduling subscription?",
+      "a": "Deputy scheduling and time tracking cost $5, $6.50, or $9 per user per month. Payroll adds a $49/mo base fee plus $8 per user per month. At 10 users on the $5 tier, core scheduling is $50/mo and payroll is $129/mo, for a combined total of $179/mo ($2,148/yr)."
+    },
+    {
+      "q": "Should small repair shops budget Xero using the 80%-off promotion?",
+      "a": "No. The 80% discount applies only to the first 3 months, saving $64.80 on Early, $141.60 on Growing, or $232.80 on Established during Year 1. Regular US monthly pricing is $27 (Early), $59 (Growing), and $97 (Established), which should anchor ongoing annual budgets."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fleetio Official Pricing (verified 2026-12-25)",
+      "url": "https://www.fleetio.com/pricing"
+    },
+    {
+      "label": "RTA Fleet Official Pricing (verified 2026-12-25)",
+      "url": "https://rtafleet.com/pricing"
+    },
+    {
+      "label": "Fiix CMMS Official Pricing (verified 2026-12-25)",
+      "url": "https://fiixsoftware.com/cmms/pricing/"
+    },
+    {
+      "label": "MaintainX Official Pricing (verified 2026-12-25)",
+      "url": "https://www.getmaintainx.com/pricing"
+    },
+    {
+      "label": "Xero US Official Pricing (verified 2026-12-25)",
+      "url": "https://www.xero.com/us/pricing-plans/"
+    },
+    {
+      "label": "Cal.com Official Pricing (verified 2026-12-25)",
+      "url": "https://cal.com/pricing"
+    },
+    {
+      "label": "Deputy Official Pricing (verified 2026-12-25)",
+      "url": "https://www.deputy.com/pricing"
+    },
+    {
+      "label": "Onfleet Official Pricing (verified 2026-12-25)",
+      "url": "https://onfleet.com/pricing"
+    },
+    {
+      "label": "OptimoRoute Official Pricing (verified 2026-12-25)",
+      "url": "https://optimoroute.com/pricing/"
+    },
+    {
+      "label": "Detrack Official Pricing (verified 2026-12-25)",
+      "url": "https://www.detrack.com/pricing/"
+    },
+    {
+      "label": "Linxup Official Pricing (verified 2026-12-25)",
+      "url": "https://www.linxup.com/pricing"
+    }
+  ]
+}

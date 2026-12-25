@@ -1,0 +1,671 @@
+{
+  "slug": "auto-repair-shop-management-pricing-2026",
+  "title": "2026 Auto Repair Shop Management Software Pricing Guide",
+  "subtitle": "Compare verified 2026 USD rate cards for Shopmonkey, Tekmetric, AutoLeap, Fullbay, Orderry, Torque360, Workshop Software, RepairDesk, MyShopAssist, and Housecall Pro across 1, 3, and 5 locations.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only; NOT mechanical safety certification, brake or torque repair advice, vehicle inspection sign-off, DOT/emissions compliance certification, or EPA hazmat disposal advice. Always verify current contract terms, seat limits, regional taxes, and optional add-on fees directly with each software vendor before purchasing.",
+  "sections": [
+    {
+      "heading": "Why Headline Shop Management Prices Mislead Multi-Bay Owners",
+      "paragraphs": [
+        "Most auto repair shop management vendors display a clean starting price designed for a single bay or a small independent garage. That headline figure rarely equals what a growing shop pays twelve months later once additional advisors, technicians, extra storefronts, tire modules, or outbound text messages appear on the invoice.",
+        "This guide draws exclusively from the BayQuail 2026 verified catalog snapshot dated 2026-12-25. That catalog contains 159 verified platforms across five categories: 35 shop-management tools, 42 fleet-accounting systems, 26 tire-collision platforms, 40 dvi-estimating apps, and 16 oss-diagnostics tools. Inside those 159 cards sit 23 commercial platforms with verified USD rate cards, 5 freemium platforms with verified USD rate cards, 15 active clean-SPDX open-source repositories totaling 35,087 GitHub stars, and 116 quote-only platforms.",
+        "Six well-known industry names are intentionally absent from those 159 catalog cards solely because live preview capture was blocked or pricing pages returned errors during verification: Jobber (listed at $29/mo+ promotional and $49/mo+ regular on getjobber.com/pricing/, excluded due to missing live preview capture), Shop-Ware (403 challenge), Shop Boss (403 challenge), ALLDATA (logo only), Protractor (404 pricing), and Mitchell 1 (404 pricing). They are noted here strictly for research completeness rather than counted inside our 159 verified entries.",
+        "Below, we examine ten verified shop-management vendors with published 2026 pricing across three real-world operating footprints: a single shop, a three-location group, and a five-location regional operator. Every dollar figure comes directly from each vendor's verified rate card, with clear notes wherever vendor sheets omit optional overages or regional taxes."
+      ]
+    },
+    {
+      "heading": "Verified 2026 USD Rate Card Snapshot (10 Vendors)",
+      "paragraphs": [
+        "Before running multi-location spreadsheets, compare each vendor's billing structure side by side. Eight of the ten platforms use a per-location model where every storefront essentially carries a full subscription. Two platforms—Tekmetric and Orderry—are categorized as base-plus-location in the BayQuail catalog, though they behave very differently once you open a third or fifth shop.",
+        "Tekmetric charges a full tier fee for each shop and adds optional per-shop fees for Multi-Shop management (+$70/mo/shop) and Tire Suite (+$39/mo/shop), while removing per-user and repair-order limits. Orderry charges one base fee plus discounted additional-location fees ($49/mo on Startup, $79/mo on Business), which produces much smaller monthly bills at three to five storefronts when its feature set covers your counter workflow."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Model Type",
+          "Published Tiers (Annual / Monthly)",
+          "Users & Key Limits",
+          "Notable Add-Ons / Terms"
+        ],
+        "rows": [
+          [
+            "Shopmonkey",
+            "Per location (commercial)",
+            "Basic $215/$239; Clever $359/$399; Genius $449/$499 per mo",
+            "Basic 3, Clever 4, Genius 5 users per shop",
+            "Extra users +$20/mo each"
+          ],
+          [
+            "Tekmetric",
+            "Base + location (commercial)",
+            "Start $179/$199; Grow $309/$349; Scale $409/$439 per mo",
+            "Unlimited users and repair orders (ROs)",
+            "Multi-Shop +$70/mo/shop; Tire Suite +$39/mo/shop"
+          ],
+          [
+            "AutoLeap",
+            "Per location (commercial)",
+            "Essentials $179/$199; Pro $309/$349; Elite $409/$449 per mo",
+            "Essentials 3, Pro 5, Elite unlimited users",
+            "No published per-seat overage on Essentials/Pro"
+          ],
+          [
+            "Fullbay",
+            "Per location (commercial)",
+            "Express $149/mo; Basic/Pro/Elite custom quote",
+            "Express is single-user heavy-duty shop plan",
+            "Extra SMS alerts $0.05/text"
+          ],
+          [
+            "Orderry",
+            "Base + location (commercial)",
+            "Hobby $39; Startup $69; Business $99; Enterprise $199 per mo",
+            "Hobby 100 orders/30d; Startup 3 staff",
+            "Startup extra staff $6/mo, extra loc $49/mo; Business extra loc $79/mo; annual saves 10%"
+          ],
+          [
+            "Torque360",
+            "Per location (commercial)",
+            "Starter $129/$149; Turbo $219/$249; Supercharged $309/$349 per mo",
+            "Starter 3 users; Turbo unlimited users + labor guides",
+            "Tier step unlocks labor guides and extra depth"
+          ],
+          [
+            "Workshop Software",
+            "Per location (commercial)",
+            "US from US$149/mo (annual or monthly)",
+            "Regional AU Silver A$99/mo ann / A$119/mo",
+            "USD and AUD regional tiers listed separately"
+          ],
+          [
+            "RepairDesk",
+            "Per location (commercial)",
+            "Standard $79/$99; Growth $119/$149 per store/mo",
+            "Priced per store location",
+            "Roughly 20% discount for annual billing"
+          ],
+          [
+            "MyShopAssist",
+            "Per location (freemium)",
+            "30-day free trial ($0); $1,999/yr ($166.58/mo equiv) or $199/mo",
+            "Single headline paid plan with free trial",
+            "Annual prepayment saves $389/yr per shop"
+          ],
+          [
+            "Housecall Pro",
+            "Per location (commercial)",
+            "Basic $59/$79; Essentials $149/$189; Max $299/$329 per mo",
+            "Built for mobile/field service workflows",
+            "First-3-month promos frequently offered"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "1, 3, and 5 Location Total Cost Comparison (Annual Billing)",
+      "paragraphs": [
+        "Scaling from one bay to three or five rooftops reveals the sharpest pricing gaps in the market. The table below multiplies published annual-billing base rates across 1, 3, and 5 locations while holding staff inside each tier's included user count and excluding optional add-ons such as SMS bundles, Tire Suite, or Multi-Shop reporting.",
+        "For Orderry, the published monthly figures ($69 Startup, $49 extra location; $99 Business, $79 extra location) are discounted by the vendor's published 10% annual savings: Startup becomes $62.10/mo for the first shop plus $44.10/mo for each additional shop, and Business becomes $89.10/mo plus $71.10/mo per extra shop. Fullbay Express and Workshop Software list one flat starting price without a separate annual discount, so we show twelve times their listed monthly amount and flag Fullbay Express as strictly single-user.",
+        "At five locations, base annual software spend ranges from $2,862/yr (Orderry Startup) and $3,540/yr (Housecall Pro Basic) up to $24,540/yr (Tekmetric Scale or AutoLeap Elite) and $26,940/yr (Shopmonkey Genius) before counting a single extra user or add-on module."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier (Annual Rate)",
+          "1 Location (Mo / Yr)",
+          "3 Locations (Mo / Yr)",
+          "5 Locations (Mo / Yr)",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Shopmonkey Basic ($215/mo)",
+            "$215 / $2,580",
+            "$645 / $7,740",
+            "$1,075 / $12,900",
+            "3 users/shop included"
+          ],
+          [
+            "Shopmonkey Clever ($359/mo)",
+            "$359 / $4,308",
+            "$1,077 / $12,924",
+            "$1,795 / $21,540",
+            "4 users/shop included"
+          ],
+          [
+            "Shopmonkey Genius ($449/mo)",
+            "$449 / $5,388",
+            "$1,347 / $16,164",
+            "$2,245 / $26,940",
+            "5 users/shop included"
+          ],
+          [
+            "Tekmetric Start ($179/mo)",
+            "$179 / $2,148",
+            "$537 / $6,444",
+            "$895 / $10,740",
+            "Unlimited users/ROs; no add-ons"
+          ],
+          [
+            "Tekmetric Grow ($309/mo)",
+            "$309 / $3,708",
+            "$927 / $11,124",
+            "$1,545 / $18,540",
+            "Unlimited users/ROs; no add-ons"
+          ],
+          [
+            "Tekmetric Scale ($409/mo)",
+            "$409 / $4,908",
+            "$1,227 / $14,724",
+            "$2,045 / $24,540",
+            "Unlimited users/ROs; no add-ons"
+          ],
+          [
+            "AutoLeap Essentials ($179/mo)",
+            "$179 / $2,148",
+            "$537 / $6,444",
+            "$895 / $10,740",
+            "3 users/shop included"
+          ],
+          [
+            "AutoLeap Pro ($309/mo)",
+            "$309 / $3,708",
+            "$927 / $11,124",
+            "$1,545 / $18,540",
+            "5 users/shop included"
+          ],
+          [
+            "AutoLeap Elite ($409/mo)",
+            "$409 / $4,908",
+            "$1,227 / $14,724",
+            "$2,045 / $24,540",
+            "Unlimited users/shop"
+          ],
+          [
+            "Fullbay Express ($149/mo)",
+            "$149 / $1,788",
+            "$447 / $5,364",
+            "$745 / $8,940",
+            "Single-user only; multi-tech custom"
+          ],
+          [
+            "Orderry Startup (-10% ann)",
+            "$62.10 / $745.20",
+            "$150.30 / $1,803.60",
+            "$238.50 / $2,862.00",
+            "Base $62.10 + $44.10/extra loc; 3 staff"
+          ],
+          [
+            "Orderry Business (-10% ann)",
+            "$89.10 / $1,069.20",
+            "$231.30 / $2,775.60",
+            "$373.50 / $4,482.00",
+            "Base $89.10 + $71.10/extra loc"
+          ],
+          [
+            "Torque360 Starter ($129/mo)",
+            "$129 / $1,548",
+            "$387 / $4,644",
+            "$645 / $7,740",
+            "3 users/shop included"
+          ],
+          [
+            "Torque360 Turbo ($219/mo)",
+            "$219 / $2,628",
+            "$657 / $7,884",
+            "$1,095 / $13,140",
+            "Unlimited users + labor guides"
+          ],
+          [
+            "Torque360 Supercharged ($309/mo)",
+            "$309 / $3,708",
+            "$927 / $11,124",
+            "$1,545 / $18,540",
+            "Full listed top tier"
+          ],
+          [
+            "Workshop Software US ($149/mo)",
+            "$149 / $1,788",
+            "$447 / $5,364",
+            "$745 / $8,940",
+            "US starting rate; AU Silver separate"
+          ],
+          [
+            "RepairDesk Standard ($79/store)",
+            "$79 / $948",
+            "$237 / $2,844",
+            "$395 / $4,740",
+            "Store-based entry plan"
+          ],
+          [
+            "RepairDesk Growth ($119/store)",
+            "$119 / $1,428",
+            "$357 / $4,284",
+            "$595 / $7,140",
+            "Store-based growth plan"
+          ],
+          [
+            "MyShopAssist Annual ($1,999/yr)",
+            "$166.58 / $1,999",
+            "$499.75 / $5,997",
+            "$832.92 / $9,995",
+            "30-day free trial available"
+          ],
+          [
+            "Housecall Pro Basic ($59/mo)",
+            "$59 / $708",
+            "$177 / $2,124",
+            "$295 / $3,540",
+            "Verify post-promo renewal rate"
+          ],
+          [
+            "Housecall Pro Essentials ($149/mo)",
+            "$149 / $1,788",
+            "$447 / $5,364",
+            "$745 / $8,940",
+            "Mid-tier mobile/field plan"
+          ],
+          [
+            "Housecall Pro Max ($299/mo)",
+            "$299 / $3,588",
+            "$897 / $10,764",
+            "$1,495 / $17,940",
+            "Top listed mobile/field plan"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Add-On Pricing Math: Tekmetric Multi-Shop (+$70) and Tire Suite (+$39)",
+      "paragraphs": [
+        "Owners frequently compare Tekmetric Grow ($309/mo annual) against AutoLeap Pro ($309/mo annual) and assume both carry identical multi-shop budgets. That tie holds only if you skip Tekmetric's optional per-shop modules.",
+        "Tekmetric prices Multi-Shop at +$70/mo per shop and Tire Suite at +$39/mo per shop. Combined, both modules add +$109/mo per storefront, or +$1,308/yr per storefront. Across five locations, those two check-boxes add $545/mo ($6,540/yr) on top of your base subscriptions.",
+        "For tire-heavy general repair groups, Tire Suite alone costs $39/mo ($468/yr) per rooftop—often cheaper than maintaining a separate specialty tire tool. Still, confirm during sales scoping whether Multi-Shop applies to every shop in the group or only secondary locations; our table applies the published per-shop rate to all three or five shops so your budget stays conservative."
+      ],
+      "table": {
+        "headers": [
+          "Tekmetric Scenario (Annual Base)",
+          "Per-Shop Monthly",
+          "1 Location (Mo / Yr)",
+          "3 Locations (Mo / Yr)",
+          "5 Locations (Mo / Yr)"
+        ],
+        "rows": [
+          [
+            "Start + Tire Suite (+$39)",
+            "$218",
+            "$218 / $2,616",
+            "$654 / $7,848",
+            "$1,090 / $13,080"
+          ],
+          [
+            "Grow + Tire Suite (+$39)",
+            "$348",
+            "$348 / $4,176",
+            "$1,044 / $12,528",
+            "$1,740 / $20,880"
+          ],
+          [
+            "Grow + Multi-Shop (+$70)",
+            "$379",
+            "N/A (single shop)",
+            "$1,137 / $13,644",
+            "$1,895 / $22,740"
+          ],
+          [
+            "Grow + Multi-Shop + Tire Suite (+$109)",
+            "$418",
+            "N/A (single shop)",
+            "$1,254 / $15,048",
+            "$2,090 / $25,080"
+          ],
+          [
+            "Scale + Multi-Shop (+$70)",
+            "$479",
+            "N/A (single shop)",
+            "$1,437 / $17,244",
+            "$2,395 / $28,740"
+          ],
+          [
+            "Scale + Multi-Shop + Tire Suite (+$109)",
+            "$518",
+            "N/A (single shop)",
+            "$1,554 / $18,648",
+            "$2,590 / $31,080"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Included Users vs. +$20/mo Seats: Modeling an 8-User Shop",
+      "paragraphs": [
+        "Even a modest four-bay garage typically has more than three logins: one owner, one service advisor, four technicians, a parts runner, and an office bookkeeper total eight users. That single staffing fact flips the winner between platforms with capped users and platforms with unlimited users.",
+        "On Shopmonkey, every user past the included cap costs +$20/mo. At eight users per shop, Basic (3 included) adds 5 × $20 = $100/mo per shop, Clever (4 included) adds 4 × $20 = $80/mo per shop, and Genius (5 included) adds 3 × $20 = $60/mo per shop. Over five locations with eight users each, Basic's seat overages alone add $500/mo ($6,000/yr).",
+        "AutoLeap publishes 3 users on Essentials and 5 users on Pro without listing a per-seat overage price, meaning an eight-person crew typically plans around Elite ($409/mo annual, unlimited users) unless AutoLeap quotes custom seat pricing. By contrast, Tekmetric (all tiers) and Torque360 Turbo ($219/mo annual) include unlimited users—saving $100 to $120 per shop each month compared to capped alternatives when every technician clocks in from a tablet."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier (Annual Base)",
+          "Included Users",
+          "Extra User Math (8 Users/Shop)",
+          "1 Shop Total (Mo / Yr)",
+          "5 Shops, 8 Users Each (Mo / Yr)"
+        ],
+        "rows": [
+          [
+            "Shopmonkey Basic ($215/mo)",
+            "3 / shop",
+            "+5 × $20 = +$100/mo/shop",
+            "$315 / $3,780",
+            "$1,575 / $18,900"
+          ],
+          [
+            "Shopmonkey Clever ($359/mo)",
+            "4 / shop",
+            "+4 × $20 = +$80/mo/shop",
+            "$439 / $5,268",
+            "$2,195 / $26,340"
+          ],
+          [
+            "Shopmonkey Genius ($449/mo)",
+            "5 / shop",
+            "+3 × $20 = +$60/mo/shop",
+            "$509 / $6,108",
+            "$2,545 / $30,540"
+          ],
+          [
+            "Tekmetric Grow ($309/mo)",
+            "Unlimited",
+            "$0 seat overage",
+            "$309 / $3,708",
+            "$1,545 / $18,540"
+          ],
+          [
+            "Tekmetric Grow + Multi-Shop",
+            "Unlimited",
+            "$0 seats; +$70/mo/shop add-on",
+            "N/A (single shop)",
+            "$1,895 / $22,740"
+          ],
+          [
+            "AutoLeap Pro ($309/mo)",
+            "5 / shop",
+            "Exceeds cap; no published seat fee",
+            "Quote or upgrade to Elite",
+            "Quote or upgrade to Elite"
+          ],
+          [
+            "AutoLeap Elite ($409/mo)",
+            "Unlimited",
+            "$0 seat overage",
+            "$409 / $4,908",
+            "$2,045 / $24,540"
+          ],
+          [
+            "Torque360 Turbo ($219/mo)",
+            "Unlimited",
+            "$0 seat overage (labor guides incl.)",
+            "$219 / $2,628",
+            "$1,095 / $13,140"
+          ],
+          [
+            "Orderry Startup (-10% ann)",
+            "3 total (acct)",
+            "List $6/extra staff; -10% ann = $5.40",
+            "$89.10 / $1,069.20 (5 extra)",
+            "$438.30 / $5,259.60 (37 extra)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Note on Orderry's 5-location, 40-staff estimate: because the verified sheet lists 3 staff included on Startup ($69/mo base, $49/mo extra location, $6/mo extra staff), the table assumes 3 account-wide staff plus 37 extra staff ($222/mo list) and 4 extra locations ($196/mo list), totaling $487/mo monthly or $438.30/mo after the 10% annual discount.",
+        "Note on Fullbay SMS charges: heavy-duty shops evaluating Fullbay should budget variable alert volume separately—extra SMS alerts cost $0.05/text, so 1,000 extra messages add $50/mo ($600/yr) and 5,000 extra messages add $250/mo ($3,000/yr) per busy shop."
+      ]
+    },
+    {
+      "heading": "Annual vs. Monthly Billing Trade-Offs (Exact Savings Breakdown)",
+      "paragraphs": [
+        "Paying annually locks in immediate savings across almost every verified shop-management tool—typically 10% to 12% among full auto-repair suites, 16.3% on MyShopAssist, roughly 20% on RepairDesk, and up to 25.3% on Housecall Pro Basic. On a single shop, those discounts range from $82.80/yr to $600/yr. Multiplied across five locations, annual billing saves $1,200/yr to $3,000/yr on base subscriptions alone.",
+        "Still, annual prepayment is not always the smartest first move. New shops, newly acquired branches, or teams migrating away from a legacy system should often run two to three months on monthly billing first. Paying an extra $20 to $50 per month for a short probation period is cheap insurance compared to discovering missing parts integrations or slow technician adoption after writing a $5,388 annual check."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Monthly Billing (Mo / Yr)",
+          "Annual Billing (Mo / Yr)",
+          "Savings per Shop (Mo / Yr)",
+          "Discount %"
+        ],
+        "rows": [
+          [
+            "Shopmonkey Basic",
+            "$239 / $2,868",
+            "$215 / $2,580",
+            "$24 / $288",
+            "10.0%"
+          ],
+          [
+            "Shopmonkey Clever",
+            "$399 / $4,788",
+            "$359 / $4,308",
+            "$40 / $480",
+            "10.0%"
+          ],
+          [
+            "Shopmonkey Genius",
+            "$499 / $5,988",
+            "$449 / $5,388",
+            "$50 / $600",
+            "10.0%"
+          ],
+          [
+            "Tekmetric Start",
+            "$199 / $2,388",
+            "$179 / $2,148",
+            "$20 / $240",
+            "10.1%"
+          ],
+          [
+            "Tekmetric Grow",
+            "$349 / $4,188",
+            "$309 / $3,708",
+            "$40 / $480",
+            "11.5%"
+          ],
+          [
+            "Tekmetric Scale",
+            "$439 / $5,268",
+            "$409 / $4,908",
+            "$30 / $360",
+            "6.8%"
+          ],
+          [
+            "AutoLeap Essentials",
+            "$199 / $2,388",
+            "$179 / $2,148",
+            "$20 / $240",
+            "10.1%"
+          ],
+          [
+            "AutoLeap Pro",
+            "$349 / $4,188",
+            "$309 / $3,708",
+            "$40 / $480",
+            "11.5%"
+          ],
+          [
+            "AutoLeap Elite",
+            "$449 / $5,388",
+            "$409 / $4,908",
+            "$40 / $480",
+            "8.9%"
+          ],
+          [
+            "Orderry Startup",
+            "$69 / $828",
+            "$62.10 / $745.20",
+            "$6.90 / $82.80",
+            "10.0%"
+          ],
+          [
+            "Orderry Business",
+            "$99 / $1,188",
+            "$89.10 / $1,069.20",
+            "$9.90 / $118.80",
+            "10.0%"
+          ],
+          [
+            "Torque360 Starter",
+            "$149 / $1,788",
+            "$129 / $1,548",
+            "$20 / $240",
+            "13.4%"
+          ],
+          [
+            "Torque360 Turbo",
+            "$249 / $2,988",
+            "$219 / $2,628",
+            "$30 / $360",
+            "12.0%"
+          ],
+          [
+            "Torque360 Supercharged",
+            "$349 / $4,188",
+            "$309 / $3,708",
+            "$40 / $480",
+            "11.5%"
+          ],
+          [
+            "RepairDesk Standard",
+            "$99 / $1,188",
+            "$79 / $948",
+            "$20 / $240",
+            "20.2%"
+          ],
+          [
+            "RepairDesk Growth",
+            "$149 / $1,788",
+            "$119 / $1,428",
+            "$30 / $360",
+            "20.1%"
+          ],
+          [
+            "MyShopAssist",
+            "$199 / $2,388",
+            "$166.58 / $1,999",
+            "$32.42 / $389",
+            "16.3%"
+          ],
+          [
+            "Housecall Pro Basic",
+            "$79 / $948",
+            "$59 / $708",
+            "$20 / $240",
+            "25.3%"
+          ],
+          [
+            "Housecall Pro Essentials",
+            "$189 / $2,268",
+            "$149 / $1,788",
+            "$40 / $480",
+            "21.2%"
+          ],
+          [
+            "Housecall Pro Max",
+            "$329 / $3,948",
+            "$299 / $3,588",
+            "$30 / $360",
+            "9.1%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing the Right Platform by Shop Profile",
+      "paragraphs": [
+        "No single price card wins every garage type. Match your shop workflow and headcount against the structural rules above before booking sales demos."
+      ],
+      "bullets": [
+        "General mechanical shop with 6+ staff per roof: Unlimited-user plans such as Tekmetric Start/Grow ($179/$309/mo annual) or Torque360 Turbo ($219/mo annual, including labor guides) avoid +$20/mo seat creep as you add apprentices and seasonal helpers.",
+        "Boutique or 3-to-5-person independent shop: Shopmonkey Basic ($215/mo annual, 3 users) and AutoLeap Essentials ($179/mo annual, 3 users) stay predictable if your total logins stay within the included seat cap.",
+        "Heavy-duty diesel and commercial truck repair: Fullbay starts at $149/mo for its single-user Express plan, while multi-tech shops require custom Basic, Pro, or Elite quotes plus $0.05/text for extra SMS alerts.",
+        "High-location, lean-budget counter operations: Orderry Startup ($62.10/mo annual base + $44.10/mo extra location) and Business ($89.10/mo + $71.10/mo extra location) dramatically undercut full automotive suites when you open three to five locations.",
+        "Mobile mechanics and field dispatch crews: Housecall Pro ($59–$299/mo annual) emphasizes field routing and job scheduling; verify regular renewal pricing after any first-three-month introductory promotion.",
+        "Independent performance, custom, or low-risk trial seekers: MyShopAssist offers a 30-day free trial ($0) and one flat annual rate ($1,999/yr), while RepairDesk starts at $79/store/mo annual and Workshop Software starts at US$149/mo.",
+        "Regional buyers outside the US: Workshop Software publishes regional AU Silver pricing separately (A$99/mo annual / A$119/mo monthly), so verify local currency billing and tax treatment before comparing against USD quotes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which auto repair shop software includes unlimited users on every published plan?",
+      "a": "Among the ten verified vendors in this guide, Tekmetric includes unlimited users and unlimited repair orders on all three published tiers (Start $179/mo, Grow $309/mo, and Scale $409/mo annual). Torque360 includes unlimited users starting on Turbo ($219/mo annual), and AutoLeap includes unlimited users on Elite ($409/mo annual)."
+    },
+    {
+      "q": "How much do extra user seats cost on Shopmonkey?",
+      "a": "Shopmonkey Basic includes 3 users, Clever includes 4 users, and Genius includes 5 users per shop. Additional users cost +$20/mo each. For an 8-user shop, that adds +$100/mo on Basic, +$80/mo on Clever, or +$60/mo on Genius."
+    },
+    {
+      "q": "Do Tekmetric Multi-Shop and Tire Suite add-ons apply per shop or per company?",
+      "a": "Tekmetric's verified rate card lists Multi-Shop at +$70/mo/shop and Tire Suite at +$39/mo/shop. On a 5-location group, adding both modules adds $545/mo ($6,540/yr) on top of base subscriptions. Always confirm in your quote whether Multi-Shop applies to all locations or only additional branches."
+    },
+    {
+      "q": "Why are Jobber, Shop-Ware, Shop Boss, ALLDATA, Protractor, and Mitchell 1 missing from the 159 catalog cards?",
+      "a": "All six were excluded solely because live preview capture was blocked or pricing pages returned missing/error responses during our 2026-12-25 audit: Jobber ($29/mo+ promo / $49/mo+ regular on getjobber.com/pricing/, missing live preview), Shop-Ware (403 challenge), Shop Boss (403 challenge), ALLDATA (logo only), Protractor (404 pricing), and Mitchell 1 (404 pricing)."
+    },
+    {
+      "q": "How do per-location plans compare to Orderry's base-plus-location pricing at 5 locations?",
+      "a": "On annual billing without add-ons, 5 locations of Orderry Startup cost $238.50/mo ($2,862/yr) before extra staff beyond 3 total, and Business costs $373.50/mo ($4,482/yr). By comparison, 5 locations of full per-location suites run $895/mo ($10,740/yr) for Tekmetric Start or AutoLeap Essentials, up to $2,245/mo ($26,940/yr) for Shopmonkey Genius."
+    },
+    {
+      "q": "When should a shop pay monthly instead of locking in an annual discount?",
+      "a": "Annual billing saves 6.8% to 25.3% across these verified rate cards—typically $240 to $600/yr per shop on full mechanical suites. However, new shops, newly opened branches, or teams migrating from another system often benefit from 2 to 3 months on monthly billing first to verify technician adoption, SMS behavior, and parts supplier links before committing to a 12-month invoice."
+    },
+    {
+      "q": "Does Fullbay charge extra for SMS messages?",
+      "a": "Yes. Fullbay lists Express single-user at $149/mo (with Basic, Pro, and Elite on custom quote) and prices extra SMS alerts at $0.05/text. Sending 1,000 extra texts per month adds $50/mo ($600/yr) per shop."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopmonkey Pricing",
+      "url": "https://www.shopmonkey.io/pricing"
+    },
+    {
+      "label": "Tekmetric Pricing",
+      "url": "https://www.tekmetric.com/pricing"
+    },
+    {
+      "label": "AutoLeap Pricing",
+      "url": "https://autoleap.com/pricing/"
+    },
+    {
+      "label": "Fullbay Pricing",
+      "url": "https://www.fullbay.com/pricing/"
+    },
+    {
+      "label": "Orderry Pricing",
+      "url": "https://orderry.com/pricing/"
+    },
+    {
+      "label": "Torque360 Pricing",
+      "url": "https://www.torque360.co/pricing/"
+    },
+    {
+      "label": "Workshop Software Get Started & Pricing",
+      "url": "https://workshopsoftware.com/get-started/"
+    },
+    {
+      "label": "RepairDesk Pricing",
+      "url": "https://www.repairdesk.co/pricing/"
+    },
+    {
+      "label": "MyShopAssist Pricing",
+      "url": "https://www.myshopassist.com/pricing"
+    },
+    {
+      "label": "Housecall Pro Pricing",
+      "url": "https://www.housecallpro.com/pricing/"
+    }
+  ]
+}

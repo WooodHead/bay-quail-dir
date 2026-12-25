@@ -1,0 +1,956 @@
+{
+  "ari-app": {
+    "logo": "/media/items/logos/ari-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ari-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "assetworks": {
+    "logo": "/media/items/logos/assetworks.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/assetworks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "audatex": {
+    "logo": "/media/items/logos/audatex.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/audatex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autel": {
+    "logo": "/media/items/logos/autel.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "auto-insight": {
+    "logo": "/media/items/logos/auto-insight.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/auto-insight.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "auto-repair-bill": {
+    "logo": "/media/items/logos/auto-repair-bill.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/auto-repair-bill.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "auto-texter": {
+    "logo": "/media/items/logos/auto-texter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/auto-texter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autodata": {
+    "logo": "/media/items/logos/autodata.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autodata.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autofluent": {
+    "logo": "/media/items/logos/autofluent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autofluent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autoglass-crm": {
+    "logo": "/media/items/logos/autoglass-crm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autoglass-crm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autoleap": {
+    "logo": "/media/items/logos/autoleap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autoleap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autovitals": {
+    "logo": "/media/items/logos/autovitals.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/autovitals.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "azuga": {
+    "logo": "/media/items/logos/azuga.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/azuga.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bay-iq": {
+    "logo": "/media/items/logos/bay-iq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bay-iq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birdeye-auto": {
+    "logo": "/media/items/logos/birdeye-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/birdeye-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bluedriver": {
+    "logo": "/media/items/logos/bluedriver.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bluedriver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bolt-on-tech": {
+    "logo": "/media/items/logos/bolt-on-tech.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bolt-on-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brightly-fleet": {
+    "logo": "/media/items/logos/brightly-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brightly-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "broadly-auto": {
+    "logo": "/media/items/logos/broadly-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/broadly-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-auto": {
+    "logo": "/media/items/logos/cal-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carista": {
+    "logo": "/media/items/logos/carista.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carista.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "caruspex-oss": {
+    "logo": "/media/items/logos/caruspex-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/caruspex-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "ccc-one": {
+    "logo": "/media/items/logos/ccc-one.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ccc-one.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cdk-global": {
+    "logo": "/media/items/logos/cdk-global.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cdk-global.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cetaris": {
+    "logo": "/media/items/logos/cetaris.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cetaris.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cin7-auto": {
+    "logo": "/media/items/logos/cin7-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cin7-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "citnow": {
+    "logo": "/media/items/logos/citnow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/citnow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clear-mechanic": {
+    "logo": "/media/items/logos/clear-mechanic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clear-mechanic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dealercenter": {
+    "logo": "/media/items/logos/dealercenter.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dealercenter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dealertrack": {
+    "logo": "/media/items/logos/dealertrack.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dealertrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy-auto": {
+    "logo": "/media/items/logos/deputy-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deputy-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "detail-bookie": {
+    "logo": "/media/items/logos/detail-bookie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/detail-bookie.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "detail-buddy": {
+    "logo": "/media/items/logos/detail-buddy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/detail-buddy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "detrack-auto": {
+    "logo": "/media/items/logos/detrack-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/detrack-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "drb-wash": {
+    "logo": "/media/items/logos/drb-wash.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/drb-wash.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments-oss": {
+    "logo": "/media/items/logos/easyappointments-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ekos-oil": {
+    "logo": "/media/items/logos/ekos-oil.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ekos-oil.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emaint-fleet": {
+    "logo": "/media/items/logos/emaint-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emaint-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ev-service-pro": {
+    "logo": "/media/items/logos/ev-service-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ev-service-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "everwash": {
+    "logo": "/media/items/logos/everwash.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/everwash.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fieldedge-auto": {
+    "logo": "/media/items/logos/fieldedge-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fieldedge-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fiix-fleet": {
+    "logo": "/media/items/logos/fiix-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fiix-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fishbowl-auto": {
+    "logo": "/media/items/logos/fishbowl-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fishbowl-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-complete": {
+    "logo": "/media/items/logos/fleet-complete.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleet-complete.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-maintenance-pro": {
+    "logo": "/media/items/logos/fleet-maintenance-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleet-maintenance-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetbase-oss": {
+    "logo": "/media/items/logos/fleetbase-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetbase-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetcomplete-eu": {
+    "logo": "/media/items/logos/fleetcomplete-eu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetcomplete-eu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetguard-auto": {
+    "logo": "/media/items/logos/fleetguard-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetguard-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetio": {
+    "logo": "/media/items/logos/fleetio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "forscan": {
+    "logo": "/media/items/logos/forscan.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/forscan.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fulcrum-auto": {
+    "logo": "/media/items/logos/fulcrum-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fulcrum-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fullbay": {
+    "logo": "/media/items/logos/fullbay.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fullbay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "garage-hive": {
+    "logo": "/media/items/logos/garage-hive.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/garage-hive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "garagebuddy-oss": {
+    "logo": "/media/items/logos/garagebuddy-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/garagebuddy-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "garageplug": {
+    "logo": "/media/items/logos/garageplug.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/garageplug.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "geotab": {
+    "logo": "/media/items/logos/geotab.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/geotab.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goaudits-auto": {
+    "logo": "/media/items/logos/goaudits-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goaudits-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gps-insight": {
+    "logo": "/media/items/logos/gps-insight.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/gps-insight.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "haynes-pro": {
+    "logo": "/media/items/logos/haynes-pro.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/haynes-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "housecall-auto": {
+    "logo": "/media/items/logos/housecall-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/housecall-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "identifix": {
+    "logo": "/media/items/logos/identifix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/identifix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inspect-point-auto": {
+    "logo": "/media/items/logos/inspect-point-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inspect-point-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inspectall-auto": {
+    "logo": "/media/items/logos/inspectall-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inspectall-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inspectify": {
+    "logo": "/media/items/logos/inspectify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inspectify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree-oss": {
+    "logo": "/media/items/logos/inventree-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kimoby": {
+    "logo": "/media/items/logos/kimoby.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kimoby.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kukui": {
+    "logo": "/media/items/logos/kukui.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kukui.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lankar": {
+    "logo": "/media/items/logos/lankar.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/lankar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "launch-tech": {
+    "logo": "/media/items/logos/launch-tech.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/launch-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "limble-fleet": {
+    "logo": "/media/items/logos/limble-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/limble-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linxup-fleet": {
+    "logo": "/media/items/logos/linxup-fleet.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/linxup-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lubelogger-oss": {
+    "logo": "/media/items/logos/lubelogger-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lubelogger-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lytx": {
+    "logo": "/media/items/logos/lytx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lytx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "madden-co": {
+    "logo": "/media/items/logos/madden-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/madden-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maintainx-fleet": {
+    "logo": "/media/items/logos/maintainx-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maintainx-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "marine-shop": {
+    "logo": "/media/items/logos/marine-shop.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/marine-shop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mashina-oss": {
+    "logo": "/media/items/logos/mashina-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/mashina-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "may-auto-oss": {
+    "logo": "/media/items/logos/may-auto-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/may-auto-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "mechanic-advisor": {
+    "logo": "/media/items/logos/mechanic-advisor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mechanic-advisor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mechanic-desk": {
+    "logo": "/media/items/logos/mechanic-desk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mechanic-desk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mhelpdesk-auto": {
+    "logo": "/media/items/logos/mhelpdesk-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mhelpdesk-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mitchell-collision": {
+    "logo": "/media/items/logos/mitchell-collision.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mitchell-collision.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mitchell1": {
+    "logo": "/media/items/logos/mitchell1.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mitchell1.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mobile-tech-rx": {
+    "logo": "/media/items/logos/mobile-tech-rx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mobile-tech-rx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "motive-fleet": {
+    "logo": "/media/items/logos/motive-fleet.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/motive-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "motor-info": {
+    "logo": "/media/items/logos/motor-info.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/motor-info.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mykaarma": {
+    "logo": "/media/items/logos/mykaarma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mykaarma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "myshopassist": {
+    "logo": "/media/items/logos/myshopassist.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/myshopassist.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "napa-tracs": {
+    "logo": "/media/items/logos/napa-tracs.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/napa-tracs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nexpart": {
+    "logo": "/media/items/logos/nexpart.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/nexpart.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "obd2-kline-oss": {
+    "logo": "/media/items/logos/obd2-kline-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/obd2-kline-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "obdium-oss": {
+    "logo": "/media/items/logos/obdium-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/obdium-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "ododash-oss": {
+    "logo": "/media/items/logos/ododash-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/ododash-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "odoo-auto": {
+    "logo": "/media/items/logos/odoo-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/odoo-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "oe-connection": {
+    "logo": "/media/items/logos/oe-connection.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/oe-connection.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "omega-edi": {
+    "logo": "/media/items/logos/omega-edi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/omega-edi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onfleet-auto": {
+    "logo": "/media/items/logos/onfleet-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onfleet-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "optimoroute-auto": {
+    "logo": "/media/items/logos/optimoroute-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optimoroute-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opustech": {
+    "logo": "/media/items/logos/opustech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opustech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orbisx": {
+    "logo": "/media/items/logos/orbisx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/orbisx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orderry": {
+    "logo": "/media/items/logos/orderry.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/orderry.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "parts-voice": {
+    "logo": "/media/items/logos/parts-voice.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/parts-voice.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "partstech": {
+    "logo": "/media/items/logos/partstech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/partstech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdr-flow": {
+    "logo": "/media/items/logos/pdr-flow.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pdr-flow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pedigree-tech": {
+    "logo": "/media/items/logos/pedigree-tech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pedigree-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pitstop-oss": {
+    "logo": "/media/items/logos/pitstop-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pitstop-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "podium-auto": {
+    "logo": "/media/items/logos/podium-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podium-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "powersports-dms": {
+    "logo": "/media/items/logos/powersports-dms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/powersports-dms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "prodemand": {
+    "logo": "/media/items/logos/prodemand.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/prodemand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "python-obd-oss": {
+    "logo": "/media/items/logos/python-obd-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/python-obd-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "quick-lube-isi": {
+    "logo": "/media/items/logos/quick-lube-isi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quick-lube-isi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickbooks-auto": {
+    "logo": "/media/items/logos/quickbooks-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quickbooks-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "repairdesk-auto": {
+    "logo": "/media/items/logos/repairdesk-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/repairdesk-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "repairify": {
+    "logo": "/media/items/logos/repairify.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/repairify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "repairlink": {
+    "logo": "/media/items/logos/repairlink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/repairlink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reynolds-rey": {
+    "logo": "/media/items/logos/reynolds-rey.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reynolds-rey.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ro-writer": {
+    "logo": "/media/items/logos/ro-writer.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ro-writer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rta-fleet": {
+    "logo": "/media/items/logos/rta-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rta-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rv-shop": {
+    "logo": "/media/items/logos/rv-shop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rv-shop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "safetyculture-auto": {
+    "logo": "/media/items/logos/safetyculture-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/safetyculture-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "samsara": {
+    "logo": "/media/items/logos/samsara.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/samsara.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "service-titan-auto": {
+    "logo": "/media/items/logos/service-titan-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/service-titan-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopmonkey": {
+    "logo": "/media/items/logos/shopmonkey.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/shopmonkey.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sortly-auto": {
+    "logo": "/media/items/logos/sortly-auto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sortly-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-auto": {
+    "logo": "/media/items/logos/square-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "steed-shop": {
+    "logo": "/media/items/logos/steed-shop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/steed-shop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-auto": {
+    "logo": "/media/items/logos/stripe-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tc-tires": {
+    "logo": "/media/items/logos/tc-tires.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tc-tires.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tekion": {
+    "logo": "/media/items/logos/tekion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tekion.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tekmetric": {
+    "logo": "/media/items/logos/tekmetric.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tekmetric.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teletrac-navman": {
+    "logo": "/media/items/logos/teletrac-navman.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teletrac-navman.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tint-wiz": {
+    "logo": "/media/items/logos/tint-wiz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tint-wiz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tire-metrix": {
+    "logo": "/media/items/logos/tire-metrix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tire-metrix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tire-tutor": {
+    "logo": "/media/items/logos/tire-tutor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tire-tutor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tire-warehouse": {
+    "logo": "/media/items/logos/tire-warehouse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tire-warehouse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "topdon": {
+    "logo": "/media/items/logos/topdon.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/topdon.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "torque360": {
+    "logo": "/media/items/logos/torque360.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/torque360.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "traccar-oss": {
+    "logo": "/media/items/logos/traccar-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/traccar-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trimble-fleet": {
+    "logo": "/media/items/logos/trimble-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trimble-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truvideo": {
+    "logo": "/media/items/logos/truvideo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/truvideo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "udsoncan-oss": {
+    "logo": "/media/items/logos/udsoncan-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/udsoncan-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "update-promise": {
+    "logo": "/media/items/logos/update-promise.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/update-promise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upkeep-fleet": {
+    "logo": "/media/items/logos/upkeep-fleet.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/upkeep-fleet.jpg",
+    "previewSource": "og-image"
+  },
+  "vast-online": {
+    "logo": "/media/items/logos/vast-online.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vast-online.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vcds": {
+    "logo": "/media/items/logos/vcds.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/vcds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vehikl-dvi": {
+    "logo": "/media/items/logos/vehikl-dvi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/vehikl-dvi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wave-auto": {
+    "logo": "/media/items/logos/wave-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wave-auto.jpg",
+    "previewSource": "og-image"
+  },
+  "wayne-reaves": {
+    "logo": "/media/items/logos/wayne-reaves.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wayne-reaves.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "web-est": {
+    "logo": "/media/items/logos/web-est.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/web-est.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "whip-around": {
+    "logo": "/media/items/logos/whip-around.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/whip-around.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wican-fw-oss": {
+    "logo": "/media/items/logos/wican-fw-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/wican-fw-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "workiz-auto": {
+    "logo": "/media/items/logos/workiz-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/workiz-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "workshop-software": {
+    "logo": "/media/items/logos/workshop-software.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/workshop-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wrench-mobile": {
+    "logo": "/media/items/logos/wrench-mobile.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wrench-mobile.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xero-auto": {
+    "logo": "/media/items/logos/xero-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xero-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xtime": {
+    "logo": "/media/items/logos/xtime.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/xtime.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-fsm-auto": {
+    "logo": "/media/items/logos/zoho-fsm-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-fsm-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-inv-auto": {
+    "logo": "/media/items/logos/zoho-inv-auto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-inv-auto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zubie-fleet": {
+    "logo": "/media/items/logos/zubie-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zubie-fleet.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

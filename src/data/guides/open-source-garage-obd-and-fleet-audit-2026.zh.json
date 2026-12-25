@@ -1,0 +1,510 @@
+{
+  "slug": "open-source-garage-obd-and-fleet-audit-2026",
+  "title": "2026 开源汽修、OBD-II 诊断与车队软件许可证及活跃度审查",
+  "subtitle": "基于 2026-12-25 快照，逐项核查全部 15 个已收录且 SPDX 许可证清晰的活跃开源仓库（合计 35,087 星标）、因预览图受阻未收录的 frappe/erpnext（42,475 星标），以及 4 个剔除项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本指南仅提供公开软件定价与资料信息参考；不构成机械安全认证、刹车或扭矩维修建议、车辆检验签字认可、DOT 或排放合规认证，也不构成美国环保署（EPA）危险废弃物处置建议。文中开源许可证对比仅为一般信息说明，不构成法律意见。",
+  "sections": [
+    {
+      "heading": "1. 审查范围、目录数量与统计规则",
+      "paragraphs": [
+        "开源软件能帮汽修厂、车队运营商和汽车工具开发者省下按人头或按车辆收取的持续授权费，但“免费下载”同样伴随合规与维护责任。没有许可证文件的仓库默认受著作权保护；采用 AGPL-3.0 的后端项目若经修改后对外提供网络服务，往往触发源码公开要求；长期停更的项目则会积累安全漏洞。",
+        "截至 2026-12-25，本报告核查了 BayQuail 评估过的全部 20 个汽车维修、车载诊断、配件库存、预约和车队管理开源仓库。在 BayQuail 全部 159 个已核实平台中（门店管理 35、车队财务 42、轮胎钣喷精洗 26、数字车检与估价 40、开源诊断 16），共有 15 个活跃且 SPDX 许可证清晰的开源仓库正式进入目录，GitHub 星标总数恰好为 35,087；开源诊断分类下的另外 1 个条目按询价模式记录，不属于这 15 个开源仓库。",
+        "除了正式收录的 15 个项目之外，本报告还如实记录两组未进入 159 个目录卡片的项目：1 个活跃且许可证清晰、但因自动预览截图受阻而未收录的仓库（frappe/erpnext，42,475 星标，GPL-3.0）；以及 4 个因许可证缺失、识别不明或超过两年未更新而被剔除的仓库（合计 1,777 星标）。以上 20 个被审查项目总计 79,339 个 GitHub 星标。"
+      ],
+      "bullets": [
+        "正式收录开源仓库：15 个｜合计 35,087 星标｜全部未归档（archived: false）｜SPDX 许可清晰（MIT、Apache-2.0、GPL-2.0、GPL-3.0、AGPL-3.0）。",
+        "预览图受阻未收录仓库：1 个（frappe/erpnext）｜42,475 星标｜许可证清晰且活跃，仅因截图受阻未计入 159 个目录卡片。",
+        "许可证或停更剔除仓库：4 个｜合计 1,777 星标｜原因包括 NOASSERTION、NONE 或最近推送停留在 2023-01-30。",
+        "审查项目合计：20 个｜截至 2026-12-25 总计 79,339 个 GitHub 星标。"
+      ]
+    },
+    {
+      "heading": "2. 全部 15 个已收录开源仓库明细（合计 35,087 星标）",
+      "paragraphs": [
+        "下表完整列出进入 BayQuail 目录的 15 个活跃且 SPDX 许可证清晰的开源仓库。将 15 项星标相加，总数精确为 35,087。每个项目的功能简介均严格对应其在目录中的真实定位，不添加未经核实的技术参数或数字。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "BayQuail 标识",
+          "星标数",
+          "SPDX 许可证",
+          "最近推送日期",
+          "是否归档",
+          "主要用途"
+        ],
+        "rows": [
+          [
+            "traccar/traccar",
+            "traccar-oss",
+            "8,420",
+            "Apache-2.0",
+            "2026-12-24",
+            "false",
+            "GPS 追踪平台（自建或托管）"
+          ],
+          [
+            "inventree/InvenTree",
+            "inventree-oss",
+            "8,257",
+            "MIT",
+            "2026-12-25",
+            "false",
+            "开源库存与配件管理系统"
+          ],
+          [
+            "fleetbase/fleetbase",
+            "fleetbase-oss",
+            "5,185",
+            "AGPL-3.0",
+            "2026-12-24",
+            "false",
+            "模块化物流与供应链系统"
+          ],
+          [
+            "alextselegidis/easyappointments",
+            "easyappointments-oss",
+            "4,566",
+            "GPL-3.0",
+            "2026-12-21",
+            "false",
+            "自建客户预约排期工具"
+          ],
+          [
+            "hargata/lubelog",
+            "lubelogger-oss",
+            "3,035",
+            "MIT",
+            "2026-11-19",
+            "false",
+            "车辆维保与油耗里程记录软件"
+          ],
+          [
+            "brendan-w/python-OBD",
+            "python-obd-oss",
+            "1,350",
+            "GPL-2.0",
+            "2025-04-07",
+            "false",
+            "读取发动机数据的 OBD-II 通信接口模块"
+          ],
+          [
+            "EdwinVW/pitstop",
+            "pitstop-oss",
+            "1,168",
+            "Apache-2.0",
+            "2026-12-25",
+            "false",
+            "展示软件架构的汽修厂示例应用"
+          ],
+          [
+            "meatpiHQ/wican-fw",
+            "wican-fw-oss",
+            "892",
+            "GPL-3.0",
+            "2026-12-18",
+            "false",
+            "汽车诊断分类下的固件开源仓库"
+          ],
+          [
+            "pylessard/python-udsoncan",
+            "udsoncan-oss",
+            "760",
+            "MIT",
+            "2026-10-26",
+            "false",
+            "Python 实现的 UDS（ISO-14229）库"
+          ],
+          [
+            "provrb/obdium",
+            "obdium-oss",
+            "570",
+            "GPL-3.0",
+            "2026-12-22",
+            "false",
+            "开源车载诊断软件"
+          ],
+          [
+            "SenseiIssei/Caruspex",
+            "caruspex-oss",
+            "362",
+            "MIT",
+            "2026-12-25",
+            "false",
+            "多品牌开源汽车诊断工具"
+          ],
+          [
+            "muki01/OBD2_K-line_Reader",
+            "obd2-kline-oss",
+            "285",
+            "GPL-3.0",
+            "2026-10-06",
+            "false",
+            "OBD2 K-line 读取器仓库"
+          ],
+          [
+            "moshiur-hridoy/OdoDash",
+            "ododash-oss",
+            "129",
+            "MIT",
+            "2026-12-24",
+            "false",
+            "自建车辆仪表与记录面板"
+          ],
+          [
+            "kosavan/mashina",
+            "mashina-oss",
+            "55",
+            "MIT",
+            "2026-12-24",
+            "false",
+            "自建车辆保养日志与开销工具"
+          ],
+          [
+            "dimitar-grigorov/GarageBuddy",
+            "garagebuddy-oss",
+            "53",
+            "MIT",
+            "2024-01-10",
+            "false",
+            "开源汽修厂管理系统"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. 许可证分布、星标集中度与更新活跃度",
+      "paragraphs": [
+        "这 15 个已收录项目的星标分布高度集中。排名前两位的 traccar/traccar（8,420 星标）与 inventree/InvenTree（8,257 星标）合计 16,677 星标，几乎占到全部 35,087 星标的一半（47.5%）。若再加上 fleetbase/fleetbase（5,185）、alextselegidis/easyappointments（4,566）与 hargata/lubelog（3,035），前五个仓库合计占了 29,463 星标。",
+        "按许可证类型统计，宽松许可在项目数量和星标占比上都占据多数：采用 MIT 或 Apache-2.0 的项目共 9 个，合计 22,239 星标（占 63.4%）。其余 6 个仓库采用强传染或网络传染许可（GPL-2.0、GPL-3.0、AGPL-3.0），合计 12,848 星标（占 36.6%）。",
+        "选型时，最近提交日期和星标数一样重要。15 个已收录仓库中有 13 个在 2026 年内仍有代码推送，其中 9 个就发生在 2026-12-25 之前的这一周。相比之下，有两个项目推送日期较早：brendan-w/python-OBD 上次推送在 2025-04-07，dimitar-grigorov/GarageBuddy 上次推送在 2024-01-10。虽然它们均未归档且许可清晰，但在正式用于日常营业之前，仍需检查依赖库安全性与兼容性。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "已收录仓库数",
+          "合计星标数",
+          "占 35,087 星标比例",
+          "包含项目"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "7",
+            "12,651",
+            "36.1%",
+            "InvenTree、lubelog、python-udsoncan、Caruspex、OdoDash、mashina、GarageBuddy"
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "9,588",
+            "27.3%",
+            "traccar、pitstop"
+          ],
+          [
+            "GPL-3.0",
+            "4",
+            "6,313",
+            "18.0%",
+            "easyappointments、wican-fw、obdium、OBD2_K-line_Reader"
+          ],
+          [
+            "AGPL-3.0",
+            "1",
+            "5,185",
+            "14.8%",
+            "fleetbase"
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "1,350",
+            "3.8%",
+            "python-OBD"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. 因预览图受阻未收录的活跃仓库：frappe/erpnext（42,475 星标）",
+      "paragraphs": [
+        "严格执行截图核验规则时，有时会把行业里星标最高的项目暂时挡在目录卡片之外。BayQuail 要求 159 个目录卡片全部具备 1:1 已核实的本地图标与界面预览图。由于抓取 frappe/erpnext 的预览图时受到拦截，它没有被放进 159 个目录卡片，因此也不计入 35,087 的目录星标总数。",
+        "必须说明的是，未收录完全是因为预览图获取受阻，绝不是许可证、代码质量或维护活跃度的问题。frappe/erpnext 拥有 42,475 个 GitHub 星标，单个仓库的星标数就超过了全部 15 个已收录开源仓库之和（35,087）；它使用清晰的 GPL-3.0 许可证，未归档，且在 2026-12-25 当天仍在推送代码。对于需要把财务、库存、采购放在一套开源系统里的大中型维修连锁或配件分销商，ERPNext 依然值得列入重点评估名单。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "星标数",
+          "SPDX 许可证",
+          "最近推送日期",
+          "是否归档",
+          "目录状态",
+          "未计入 159 张卡片的原因"
+        ],
+        "rows": [
+          [
+            "frappe/erpnext",
+            "42,475",
+            "GPL-3.0",
+            "2026-12-25",
+            "false",
+            "预览受阻未收录（本指南单独记录）",
+            "自动预览抓取被拦截；许可证清晰且活跃"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. 被剔除的 4 个仓库（许可证异常或停更超过两年）",
+      "paragraphs": [
+        "以下 4 个项目在审查后被正式排除出 BayQuail 的 159 个目录卡片。值得注意的是，它们在 GitHub 上的状态全都是未归档（archived: false）。这也说明只靠“是否归档”筛项目是不够的，部署前必须同时核查 SPDX 许可字段和最近提交时间。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "星标数",
+          "许可证字段",
+          "最近推送日期",
+          "是否归档",
+          "剔除原因"
+        ],
+        "rows": [
+          [
+            "openvehicles/Open-Vehicle-Monitoring-System-3",
+            "896",
+            "NOASSERTION",
+            "2026-12-25",
+            "false",
+            "SPDX 识别不明，需人工逐字核查许可文本"
+          ],
+          [
+            "akhilrex/hammond",
+            "590",
+            "AGPL-3.0",
+            "2023-01-30",
+            "false",
+            "长期未更新（距 2026-12-25 已超过两年）"
+          ],
+          [
+            "QBCoreStore/qbcorestore-garages",
+            "194",
+            "NONE",
+            "2025-03-18",
+            "false",
+            "未检测到许可证文件（默认受著作权限制）"
+          ],
+          [
+            "Hazrat-Ali9/Car-Service-Frontend",
+            "97",
+            "NONE",
+            "2026-12-14",
+            "false",
+            "虽有近期更新，但未授予任何开源许可"
+          ]
+        ]
+      },
+      "bullets": [
+        "NOASSERTION 不等于项目质量差：openvehicles/Open-Vehicle-Monitoring-System-3 非常活跃（2026-12-25 仍有推送，896 星标）。自动工具标为 NOASSERTION 通常是因为许可文本含多种条款或格式不标准，商用前需要人工通读完整许可文件。",
+        "NONE 直接带来合规风险：QBCoreStore/qbcorestore-garages 与 Hazrat-Ali9/Car-Service-Frontend 虽然代码公开可见，但没有任何授权文件。没有许可就不代表允许企业随意复制、修改或用于商业经营。",
+        "akhilrex/hammond 为何被剔除：尽管它带清晰的 AGPL-3.0 许可，但最近一次推送停留在 2023-01-30，距 2026-12-25 快照已接近四年。如果只是寻找活跃的自建车辆维保记录本，通常可优先评估 hargata/lubelog（2026-11-19）、kosavan/mashina（2026-12-24）或 moshiur-hridoy/OdoDash（2026-12-24）。"
+      ]
+    },
+    {
+      "heading": "6. 常见开源许可证实用对比（仅供参考，不构成法律意见）",
+      "paragraphs": [
+        "重要提示：本节内容仅作一般信息参考，不构成任何法律意见。开源义务会受到链接方式、修改程度、是否对外分发、是否通过网络提供服务以及所在地区法律的影响。若计划基于开源代码开发商业软件、烧录车载硬件固件或上线收费 SaaS，请务必咨询合资格的专业律师。",
+        "从日常经营视角看，修理厂只在内网自用，与软件公司把修改后的代码打包进硬件销售或做成云端收费服务，面对的规则差别很大。下表概括了本次审查涉及的几类许可的核心差异。"
+      ],
+      "table": {
+        "headers": [
+          "许可证类别",
+          "本次审查代表项目",
+          "门店内部自用",
+          "修改后作为 SaaS 对外服务",
+          "分发修改后的代码或固件",
+          "日常选用要点"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "InvenTree、lubelog、python-udsoncan、Caruspex、OdoDash、mashina、GarageBuddy",
+            "保留版权与许可声明即可",
+            "通常允许，保留声明即可",
+            "通常允许，保留声明即可",
+            "二次开发限制最少；注意保留原始声明"
+          ],
+          [
+            "Apache-2.0",
+            "traccar、pitstop",
+            "保留声明即可",
+            "通常允许，保留声明即可",
+            "允许，须注明改动并保留声明",
+            "与 MIT 同样宽松，并带有明确的专利授权条款"
+          ],
+          [
+            "GPL-2.0 / GPL-3.0",
+            "python-OBD（2.0）；easyappointments、wican-fw、obdium、OBD2_K-line_Reader、erpnext（3.0）",
+            "内部运行通常允许",
+            "仅在内部或未分发条件下通常不触发开源（需结合细节核实）",
+            "分发修改版软件或固件通常须同步公开源码",
+            "涉及车载硬件固件时，须仔细核对具体 GPL 版本条款"
+          ],
+          [
+            "AGPL-3.0",
+            "fleetbase（已收录）；hammond（停更剔除）",
+            "内部运行通常允许",
+            "修改后通过网络供外部用户使用可能触发公开源码义务",
+            "分发时须同步公开源码",
+            "若计划改造成收费云端平台，动手前须提前评估"
+          ],
+          [
+            "NOASSERTION / NONE",
+            "Open-Vehicle-Monitoring-System-3（NOASSERTION）；qbcorestore-garages 与 Car-Service-Frontend（NONE）",
+            "边界不清或无授权，存在侵权风险",
+            "不得默认允许",
+            "不得默认允许",
+            "NOASSERTION 须人工审阅原文；NONE 表示未授予使用权"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. 零授权费开源软件 vs 商业 SaaS 现实账本",
+      "paragraphs": [
+        "开源软件的授权费确实是 $0，单看报价很难有商业软件比得过它。但在真实经营中，服务器租用、数据备份、系统升级、漏洞修补、诊断线束适配以及员工排障耗时，全都是看得见的投入。",
+        "拿自建开源项目和 BayQuail 核实过的 2026 美元商业价目对比时会发现，不少商业分类现在已经提供了免费起步档位或很低的入门月费，小店完全可以省去自己运维服务器的麻烦："
+      ],
+      "bullets": [
+        "客户预约：对比 alextselegidis/easyappointments（$0 授权，GPL-3.0）与 Cal.com（个人永久免费 $0；Teams 年付 $12/用户/月；Organizations 年付 $28/用户/月）。",
+        "配件库存：对比 inventree/InvenTree（$0 授权，MIT）与 Sortly（免费版限 100 件独特物品；Advanced 年付 $24/月；Ultra 年付 $74/月）或 Zoho Inventory（Standard 年付 $29/月，含 3 用户与 2 个地点）。",
+        "车辆维护记录：对比 hargata/lubelog（$0 授权，MIT）与 Fleetio Essential（年付 $4/车/月，月付 $5）、MaintainX Free（$0 不限工单）或 Fiix Free（$0 限 25 条有效 PM）。",
+        "GPS 定位：对比 traccar/traccar（$0 授权，Apache-2.0）与 Linxup（GPS 基础 $25/车/月起；组合包 $30/车/月加 $69–$99 硬件）。自建 Traccar 虽省软件费，仍需自行承担定位终端硬件与流量卡费用。",
+        "完整汽修门店参考：EdwinVW/pitstop（Apache-2.0）本身只是展示软件架构的示例应用，并非可开店收钱的成品系统；成熟商业门店软件公开年付价包括 Tekmetric（$179–$409/月）、AutoLeap（$179–$409/月）、Torque360（$129–$309/月）及 Shopmonkey（$215–$449/月）。"
+      ]
+    },
+    {
+      "heading": "8. 上线部署前的核查清单",
+      "paragraphs": [
+        "在把任何开源汽车工具投入真实工位、移动维修车或商业开发计划之前，建议逐条过一遍下面的检查项。"
+      ],
+      "bullets": [
+        "直接阅读仓库里的完整 LICENSE 文件和第三方依赖清单，不要只看网页上的许可徽章，遇到 NOASSERTION、GPL 或 AGPL 更要仔细确认。",
+        "结合提交时间评估后续维护能力：对推送较早的 dimitar-grigorov/GarageBuddy（2024-01-10）和 brendan-w/python-OBD（2025-04-07）保持谨慎，先测试依赖更新情况。",
+        "看清项目原本定位：不要把 EdwinVW/pitstop 这类架构示例工程直接当成生产级门店开单系统。",
+        "绝不把开源 OBD-II、UDS 或 K-line 读取程序当作经过认证的安全检测、刹车扭矩、车检签字或排放合规工具。",
+        "把车载诊断设备和自建追踪服务器与收银财务网络隔离，及时更新安全补丁，并定期演练数据备份恢复。",
+        "说明未进入 159 张卡片的常见商业厂商：Shop-Ware、Shop Boss、ALLDATA、Protractor、Mitchell 1 与 Jobber 均仅因 2026-12-25 核验期间预览图受阻或缺失而未纳入卡片，不应误认为它们被目录评为不合格。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么这 15 个已收录开源仓库的星标总和恰好是 35,087？",
+      "a": "把 2026-12-25 核实的 15 个仓库星标逐一相加：traccar（8,420）+ InvenTree（8,257）+ fleetbase（5,185）+ easyappointments（4,566）+ lubelog（3,035）+ python-OBD（1,350）+ pitstop（1,168）+ wican-fw（892）+ python-udsoncan（760）+ obdium（570）+ Caruspex（362）+ OBD2_K-line_Reader（285）+ OdoDash（129）+ mashina（55）+ GarageBuddy（53），总和精确为 35,087。"
+    },
+    {
+      "q": "为什么星标高达 42,475 的 frappe/erpnext 没有出现在 159 个目录卡片里？",
+      "a": "frappe/erpnext 的 SPDX 许可证（GPL-3.0）清晰且非常活跃（2026-12-25 仍有推送，未归档）。它没有进入 159 张目录卡片，纯粹是因为自动获取界面预览图时被拦截，因此本指南专门将其单独列出。"
+    },
+    {
+      "q": "NOASSERTION 和 NONE 这两种异常标记有什么区别？",
+      "a": "本回答仅供参考，不构成法律意见。NOASSERTION 表示自动工具无法清晰归类许可文本（例如 openvehicles/Open-Vehicle-Monitoring-System-3，需要人工通读原始文件）；NONE 表示仓库根本没有检测到许可证文件（例如 QBCoreStore/qbcorestore-garages 和 Hazrat-Ali9/Car-Service-Frontend），默认仍受著作权保护，不能擅自商用。"
+    },
+    {
+      "q": "做云端收费汽修软件时，AGPL-3.0 和 GPL-3.0 有什么不同？",
+      "a": "本回答仅供参考，不构成法律意见。GPL-3.0 通常在分发修改后的软件或固件副本时触发源码公开要求；AGPL-3.0 则进一步覆盖“通过网络向外部用户提供修改后服务”的情形。基于 fleetbase/fleetbase 改造商业云服务前，应请专业律师评估。"
+    },
+    {
+      "q": "为什么剔除了 akhilrex/hammond，而保留了 GarageBuddy 和 python-OBD？",
+      "a": "akhilrex/hammond 的最近推送停留在 2023-01-30，因超过两年未更新而被剔除；brendan-w/python-OBD（2025-04-07）与 dimitar-grigorov/GarageBuddy（2024-01-10）仍保留在 15 个未归档目录仓库中，但我们在正文中已明确提醒使用者部署前先核查维护现状。"
+    },
+    {
+      "q": "什么时候自建开源方案比直接买商业 SaaS 更划算？",
+      "a": "当团队自有懂服务器维护和备份的技术人员、重视数据完全自主，且车辆或账号规模大到商业月费非常高昂时，自建往往更省钱，例如用 traccar/traccar 承担定位平台或用 inventree/InvenTree 管理配件。如果没有专职技术人员，小店优先用 MaintainX Free、Fiix Free、Sortly Free 或 Cal.com Free 等零元入门档位通常更省心。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "traccar/traccar GitHub 仓库（8,420 星标，Apache-2.0）",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "inventree/InvenTree GitHub 仓库（8,257 星标，MIT）",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "fleetbase/fleetbase GitHub 仓库（5,185 星标，AGPL-3.0）",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "alextselegidis/easyappointments GitHub 仓库（4,566 星标，GPL-3.0）",
+      "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+      "label": "hargata/lubelog GitHub 仓库（3,035 星标，MIT）",
+      "url": "https://github.com/hargata/lubelog"
+    },
+    {
+      "label": "brendan-w/python-OBD GitHub 仓库（1,350 星标，GPL-2.0）",
+      "url": "https://github.com/brendan-w/python-OBD"
+    },
+    {
+      "label": "EdwinVW/pitstop GitHub 仓库（1,168 星标，Apache-2.0）",
+      "url": "https://github.com/EdwinVW/pitstop"
+    },
+    {
+      "label": "meatpiHQ/wican-fw GitHub 仓库（892 星标，GPL-3.0）",
+      "url": "https://github.com/meatpiHQ/wican-fw"
+    },
+    {
+      "label": "pylessard/python-udsoncan GitHub 仓库（760 星标，MIT）",
+      "url": "https://github.com/pylessard/python-udsoncan"
+    },
+    {
+      "label": "provrb/obdium GitHub 仓库（570 星标，GPL-3.0）",
+      "url": "https://github.com/provrb/obdium"
+    },
+    {
+      "label": "SenseiIssei/Caruspex GitHub 仓库（362 星标，MIT）",
+      "url": "https://github.com/SenseiIssei/Caruspex"
+    },
+    {
+      "label": "muki01/OBD2_K-line_Reader GitHub 仓库（285 星标，GPL-3.0）",
+      "url": "https://github.com/muki01/OBD2_K-line_Reader"
+    },
+    {
+      "label": "moshiur-hridoy/OdoDash GitHub 仓库（129 星标，MIT）",
+      "url": "https://github.com/moshiur-hridoy/OdoDash"
+    },
+    {
+      "label": "kosavan/mashina GitHub 仓库（55 星标，MIT）",
+      "url": "https://github.com/kosavan/mashina"
+    },
+    {
+      "label": "dimitar-grigorov/GarageBuddy GitHub 仓库（53 星标，MIT）",
+      "url": "https://github.com/dimitar-grigorov/GarageBuddy"
+    },
+    {
+      "label": "frappe/erpnext GitHub 仓库（42,475 星标，GPL-3.0，预览受阻未收录）",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "label": "openvehicles/Open-Vehicle-Monitoring-System-3（896 星标，NOASSERTION，已剔除）",
+      "url": "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3"
+    },
+    {
+      "label": "akhilrex/hammond（590 星标，AGPL-3.0，停更 2023-01-30，已剔除）",
+      "url": "https://github.com/akhilrex/hammond"
+    },
+    {
+      "label": "QBCoreStore/qbcorestore-garages（194 星标，NONE，已剔除）",
+      "url": "https://github.com/QBCoreStore/qbcorestore-garages"
+    },
+    {
+      "label": "Hazrat-Ali9/Car-Service-Frontend（97 星标，NONE，已剔除）",
+      "url": "https://github.com/Hazrat-Ali9/Car-Service-Frontend"
+    }
+  ]
+}
