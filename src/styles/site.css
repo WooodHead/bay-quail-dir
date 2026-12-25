@@ -28,6 +28,11 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+html {
+  overflow-x: clip;
+  overflow-y: scroll;
+  scroll-behavior: auto;
+}
 html, body {
   margin: 0; padding: 0;
   background: var(--bq-bg);
@@ -47,6 +52,7 @@ h1, h2, h3, h4 {
   overflow-wrap: anywhere;
   min-width: 0;
 }
+h1 { text-wrap: balance; }
 
 .bq-notice-bar {
   background: var(--bq-banner);
